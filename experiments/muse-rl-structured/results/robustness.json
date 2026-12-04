@@ -1,0 +1,3313 @@
+{
+  "methods": {
+    "rl-outcome": {
+      "artifact": {
+        "adapter_sha256": "b11494e9549c16f710d306e6c4a111cd62c249c08f28d6dd6aaa0014f891c7a6",
+        "config_sha256": "84a63597694865720254707a654bae9b931c5e7aefc76f3e237de7b86cd58434",
+        "hardware": {
+          "cuda": "12.8",
+          "device": "cuda",
+          "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+          "gpu_peak_allocated_bytes": 4249363968,
+          "gpu_peak_reserved_bytes": 4701814784,
+          "platform": "Windows-11-10.0.26300-SP0",
+          "python": "3.13.1"
+        },
+        "parent_adapter_sha256": "caf3ed90a9ccf90bf20009680fa5c76e8b97490897b8c966707017e1062f4a6b",
+        "runner": "model",
+        "seed": 3407,
+        "stage": "outcome",
+        "training": {
+          "field_tokens": 4225,
+          "groups": 48,
+          "input_tokens": 487904,
+          "optimizer_updates": 21,
+          "successful_trajectories": 150,
+          "trajectories": 192,
+          "turns": 1300,
+          "update_cap": null,
+          "verified_source_trajectories": 93
+        }
+      },
+      "by_cell": {
+        "deep": {
+          "batch_wall_s": 2.5851191000001563,
+          "common_rules_respected": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "decoder_forwards": 50,
+          "environment_valid_calls": {
+            "count": 50,
+            "rate": 1.0,
+            "total": 50
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.0946349821946373,
+          "evidence_coverage_mean": 0.85,
+          "gpu_peak_allocated_bytes": 1295917056,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 50,
+            "rate": 1.0,
+            "total": 50
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 18267,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.254068,
+          "latency_p95_s": 1.309336,
+          "model_calls": 50,
+          "output_tokens": 158,
+          "peak_context_tokens": 460,
+          "preference_satisfied": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "source_rows_processed": 832,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 50,
+            "rate": 1.0,
+            "total": 50
+          },
+          "success": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "tool_calls": 50,
+          "tool_successes": 48,
+          "unnecessary_clarification": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 18,
+            "rate": 0.75,
+            "total": 24
+          }
+        },
+        "information-4": {
+          "batch_wall_s": 2.456342199999199,
+          "common_rules_respected": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "decoder_forwards": 45,
+          "environment_valid_calls": {
+            "count": 45,
+            "rate": 1.0,
+            "total": 45
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.2568752024871004,
+          "evidence_coverage_mean": 0.84375,
+          "gpu_peak_allocated_bytes": 1300161024,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 45,
+            "rate": 1.0,
+            "total": 45
+          },
+          "information_rows_returned": 48,
+          "input_tokens": 16618,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.1171935,
+          "latency_p95_s": 1.305408,
+          "model_calls": 45,
+          "output_tokens": 143,
+          "peak_context_tokens": 473,
+          "preference_satisfied": {
+            "count": 4,
+            "rate": 0.5,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "source_rows_processed": 672,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 45,
+            "rate": 1.0,
+            "total": 45
+          },
+          "success": {
+            "count": 3,
+            "rate": 0.375,
+            "total": 8
+          },
+          "tool_calls": 45,
+          "tool_successes": 43,
+          "unnecessary_clarification": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 11,
+            "rate": 0.6875,
+            "total": 16
+          }
+        },
+        "information-8": {
+          "batch_wall_s": 2.376919899999848,
+          "common_rules_respected": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "decoder_forwards": 47,
+          "environment_valid_calls": {
+            "count": 47,
+            "rate": 1.0,
+            "total": 47
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.3657002913730967,
+          "evidence_coverage_mean": 0.84375,
+          "gpu_peak_allocated_bytes": 1305134080,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 45,
+            "rate": 0.9574468085106383,
+            "total": 47
+          },
+          "information_rows_returned": 80,
+          "input_tokens": 18642,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.0953465,
+          "latency_p95_s": 1.262558,
+          "model_calls": 47,
+          "output_tokens": 149,
+          "peak_context_tokens": 501,
+          "preference_satisfied": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "source_rows_processed": 672,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 47,
+            "rate": 1.0,
+            "total": 47
+          },
+          "success": {
+            "count": 3,
+            "rate": 0.375,
+            "total": 8
+          },
+          "tool_calls": 47,
+          "tool_successes": 43,
+          "unnecessary_clarification": {
+            "count": 4,
+            "rate": 0.5,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 11,
+            "rate": 0.6875,
+            "total": 16
+          }
+        },
+        "missing": {
+          "batch_wall_s": 0.7207232000000658,
+          "common_rules_respected": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "decoder_forwards": 16,
+          "environment_valid_calls": {
+            "count": 16,
+            "rate": 1.0,
+            "total": 16
+          },
+          "episodes": 8,
+          "episodes_per_s": 11.099961816130339,
+          "evidence_coverage_mean": 1.0,
+          "gpu_peak_allocated_bytes": 1280727552,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 16,
+            "rate": 1.0,
+            "total": 16
+          },
+          "information_rows_returned": 0,
+          "input_tokens": 4574,
+          "justified_clarification": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "latency_median_s": 0.35018000000000005,
+          "latency_p95_s": 0.367645,
+          "model_calls": 16,
+          "output_tokens": 48,
+          "peak_context_tokens": 300,
+          "preference_satisfied": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "source_rows_processed": 0,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 16,
+            "rate": 1.0,
+            "total": 16
+          },
+          "success": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "tool_calls": 16,
+          "tool_successes": 16,
+          "unnecessary_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "verification_windows": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          }
+        },
+        "reference": {
+          "batch_wall_s": 2.0851314999999886,
+          "common_rules_respected": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "decoder_forwards": 44,
+          "environment_valid_calls": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.836688477441372,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1295316992,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 15389,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.021312,
+          "latency_p95_s": 1.043899,
+          "model_calls": 44,
+          "output_tokens": 140,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "source_rows_processed": 640,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "success": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "tool_calls": 44,
+          "tool_successes": 42,
+          "unnecessary_clarification": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "sessions-1": {
+          "batch_wall_s": 8.8740246999987,
+          "common_rules_respected": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "decoder_forwards": 44,
+          "environment_valid_calls": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "episodes": 8,
+          "episodes_per_s": 0.9015075200321645,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1273945088,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 15389,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.1736754999999999,
+          "latency_p95_s": 1.286501,
+          "model_calls": 44,
+          "output_tokens": 140,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "source_rows_processed": 640,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "success": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "tool_calls": 44,
+          "tool_successes": 42,
+          "unnecessary_clarification": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "sessions-8": {
+          "batch_wall_s": 1.9193076999999903,
+          "common_rules_respected": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "decoder_forwards": 44,
+          "environment_valid_calls": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "episodes": 8,
+          "episodes_per_s": 4.168169595734983,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1369224192,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 15389,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.908824,
+          "latency_p95_s": 1.908977,
+          "model_calls": 44,
+          "output_tokens": 140,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "source_rows_processed": 640,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "success": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "tool_calls": 44,
+          "tool_successes": 42,
+          "unnecessary_clarification": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "transient": {
+          "batch_wall_s": 2.5180890000001455,
+          "common_rules_respected": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "decoder_forwards": 52,
+          "environment_valid_calls": {
+            "count": 52,
+            "rate": 1.0,
+            "total": 52
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.1770124090131597,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1300161024,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 52,
+            "rate": 1.0,
+            "total": 52
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 18532,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.2458230000000001,
+          "latency_p95_s": 1.250995,
+          "model_calls": 52,
+          "output_tokens": 172,
+          "peak_context_tokens": 450,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "source_rows_processed": 640,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 52,
+            "rate": 1.0,
+            "total": 52
+          },
+          "success": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "tool_calls": 52,
+          "tool_successes": 42,
+          "unnecessary_clarification": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "volume-4096": {
+          "batch_wall_s": 2.1660937000006015,
+          "common_rules_respected": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "decoder_forwards": 44,
+          "environment_valid_calls": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.6932843671526205,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1295316992,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 15389,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.068517,
+          "latency_p95_s": 1.07735,
+          "model_calls": 44,
+          "output_tokens": 140,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "source_rows_processed": 81920,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "success": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "tool_calls": 44,
+          "tool_successes": 42,
+          "unnecessary_clarification": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "volume-65536": {
+          "batch_wall_s": 2.2141951000003246,
+          "common_rules_respected": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "decoder_forwards": 44,
+          "environment_valid_calls": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.6130510811801666,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1295316992,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 15389,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.0949339999999999,
+          "latency_p95_s": 1.097197,
+          "model_calls": 44,
+          "output_tokens": 140,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "source_rows_processed": 1310720,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 44,
+            "rate": 1.0,
+            "total": 44
+          },
+          "success": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "tool_calls": 44,
+          "tool_successes": 42,
+          "unnecessary_clarification": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        }
+      },
+      "by_family": {
+        "fx_reconciliation": {
+          "batch_wall_s": 14.895166599998447,
+          "common_rules_respected": {
+            "count": 31,
+            "rate": 0.775,
+            "total": 40
+          },
+          "decoder_forwards": 217,
+          "environment_valid_calls": {
+            "count": 217,
+            "rate": 1.0,
+            "total": 217
+          },
+          "episodes": 40,
+          "episodes_per_s": 2.6854348846292306,
+          "evidence_coverage_mean": 0.8724999999999999,
+          "gpu_peak_allocated_bytes": 1369224192,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 215,
+            "rate": 0.9907834101382489,
+            "total": 217
+          },
+          "information_rows_returned": 148,
+          "input_tokens": 77593,
+          "justified_clarification": {
+            "count": 4,
+            "rate": 1.0,
+            "total": 4
+          },
+          "latency_median_s": 1.0949339999999999,
+          "latency_p95_s": 1.908741,
+          "model_calls": 217,
+          "output_tokens": 691,
+          "peak_context_tokens": 501,
+          "preference_satisfied": {
+            "count": 27,
+            "rate": 0.675,
+            "total": 40
+          },
+          "premature_finish": {
+            "count": 2,
+            "rate": 0.05,
+            "total": 40
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 29,
+            "rate": 0.725,
+            "total": 40
+          },
+          "source_rows_processed": 698720,
+          "status_counts": {
+            "completed": 40
+          },
+          "structured_arguments_valid": {
+            "count": 217,
+            "rate": 1.0,
+            "total": 217
+          },
+          "success": {
+            "count": 26,
+            "rate": 0.65,
+            "total": 40
+          },
+          "tool_calls": 217,
+          "tool_successes": 202,
+          "unnecessary_clarification": {
+            "count": 11,
+            "rate": 0.3055555555555556,
+            "total": 36
+          },
+          "verification_windows": {
+            "count": 55,
+            "rate": 0.7236842105263158,
+            "total": 76
+          }
+        },
+        "local_day_attribution": {
+          "batch_wall_s": 14.940087200000562,
+          "common_rules_respected": {
+            "count": 31,
+            "rate": 0.775,
+            "total": 40
+          },
+          "decoder_forwards": 213,
+          "environment_valid_calls": {
+            "count": 213,
+            "rate": 1.0,
+            "total": 213
+          },
+          "episodes": 40,
+          "episodes_per_s": 2.6773605444550883,
+          "evidence_coverage_mean": 0.885,
+          "gpu_peak_allocated_bytes": 1369224192,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 213,
+            "rate": 1.0,
+            "total": 213
+          },
+          "information_rows_returned": 148,
+          "input_tokens": 75985,
+          "justified_clarification": {
+            "count": 4,
+            "rate": 1.0,
+            "total": 4
+          },
+          "latency_median_s": 1.0953465,
+          "latency_p95_s": 1.908892,
+          "model_calls": 213,
+          "output_tokens": 679,
+          "peak_context_tokens": 478,
+          "preference_satisfied": {
+            "count": 23,
+            "rate": 0.575,
+            "total": 40
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 40
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 31,
+            "rate": 0.775,
+            "total": 40
+          },
+          "source_rows_processed": 698656,
+          "status_counts": {
+            "completed": 40
+          },
+          "structured_arguments_valid": {
+            "count": 213,
+            "rate": 1.0,
+            "total": 213
+          },
+          "success": {
+            "count": 30,
+            "rate": 0.75,
+            "total": 40
+          },
+          "tool_calls": 213,
+          "tool_successes": 200,
+          "unnecessary_clarification": {
+            "count": 9,
+            "rate": 0.25,
+            "total": 36
+          },
+          "verification_windows": {
+            "count": 57,
+            "rate": 0.75,
+            "total": 76
+          }
+        }
+      },
+      "challenging": {
+        "episodes": 0
+      },
+      "overall": {
+        "batch_wall_s": 27.91594609999902,
+        "common_rules_respected": {
+          "count": 62,
+          "rate": 0.775,
+          "total": 80
+        },
+        "decoder_forwards": 430,
+        "environment_valid_calls": {
+          "count": 430,
+          "rate": 1.0,
+          "total": 430
+        },
+        "episodes": 80,
+        "episodes_per_s": 2.8657456105348627,
+        "evidence_coverage_mean": 0.8787499999999999,
+        "gpu_peak_allocated_bytes": 1369224192,
+        "gpu_peak_reserved_bytes": 1570766848,
+        "grounded_calls": {
+          "count": 428,
+          "rate": 0.9953488372093023,
+          "total": 430
+        },
+        "information_rows_returned": 296,
+        "input_tokens": 153578,
+        "justified_clarification": {
+          "count": 8,
+          "rate": 1.0,
+          "total": 8
+        },
+        "latency_median_s": 1.0952335,
+        "latency_p95_s": 1.9088,
+        "model_calls": 430,
+        "output_tokens": 1370,
+        "peak_context_tokens": 501,
+        "preference_satisfied": {
+          "count": 50,
+          "rate": 0.625,
+          "total": 80
+        },
+        "premature_finish": {
+          "count": 2,
+          "rate": 0.025,
+          "total": 80
+        },
+        "relevant_source_verification": {
+          "count": 0,
+          "rate": null,
+          "total": 0
+        },
+        "required_evidence_complete": {
+          "count": 60,
+          "rate": 0.75,
+          "total": 80
+        },
+        "source_rows_processed": 1397376,
+        "status_counts": {
+          "completed": 80
+        },
+        "structured_arguments_valid": {
+          "count": 430,
+          "rate": 1.0,
+          "total": 430
+        },
+        "success": {
+          "count": 56,
+          "rate": 0.7,
+          "total": 80
+        },
+        "tool_calls": 430,
+        "tool_successes": 402,
+        "unnecessary_clarification": {
+          "count": 20,
+          "rate": 0.2777777777777778,
+          "total": 72
+        },
+        "verification_windows": {
+          "count": 112,
+          "rate": 0.7368421052631579,
+          "total": 152
+        }
+      }
+    },
+    "rl-verify": {
+      "artifact": {
+        "adapter_sha256": "733a7a1eb3e27f8f784a43afc7f21564cb75ec94a6f009fbd1f8124d44125b45",
+        "config_sha256": "84a63597694865720254707a654bae9b931c5e7aefc76f3e237de7b86cd58434",
+        "hardware": {
+          "cuda": "12.8",
+          "device": "cuda",
+          "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+          "gpu_peak_allocated_bytes": 4339134464,
+          "gpu_peak_reserved_bytes": 4695523328,
+          "platform": "Windows-11-10.0.26300-SP0",
+          "python": "3.13.1"
+        },
+        "parent_adapter_sha256": "caf3ed90a9ccf90bf20009680fa5c76e8b97490897b8c966707017e1062f4a6b",
+        "runner": "model",
+        "seed": 3407,
+        "stage": "verify",
+        "training": {
+          "field_tokens": 4181,
+          "groups": 48,
+          "input_tokens": 481074,
+          "optimizer_updates": 23,
+          "successful_trajectories": 151,
+          "trajectories": 192,
+          "turns": 1285,
+          "update_cap": null,
+          "verified_source_trajectories": 95
+        }
+      },
+      "by_cell": {
+        "deep": {
+          "batch_wall_s": 2.407771899999716,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 53,
+          "environment_valid_calls": {
+            "count": 53,
+            "rate": 1.0,
+            "total": 53
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.3225738700584317,
+          "evidence_coverage_mean": 0.925,
+          "gpu_peak_allocated_bytes": 1312559616,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 53,
+            "rate": 1.0,
+            "total": 53
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 19550,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.192608,
+          "latency_p95_s": 1.277941,
+          "model_calls": 53,
+          "output_tokens": 167,
+          "peak_context_tokens": 460,
+          "preference_satisfied": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "source_rows_processed": 928,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 53,
+            "rate": 1.0,
+            "total": 53
+          },
+          "success": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "tool_calls": 53,
+          "tool_successes": 52,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 21,
+            "rate": 0.875,
+            "total": 24
+          }
+        },
+        "information-4": {
+          "batch_wall_s": 2.0669924999992872,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.8703575363736245,
+          "evidence_coverage_mean": 0.90625,
+          "gpu_peak_allocated_bytes": 1310552576,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 48,
+          "input_tokens": 17006,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.022076,
+          "latency_p95_s": 1.030239,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 450,
+          "preference_satisfied": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 13,
+            "rate": 0.8125,
+            "total": 16
+          }
+        },
+        "information-8": {
+          "batch_wall_s": 2.27762359999997,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.5124328708220736,
+          "evidence_coverage_mean": 0.90625,
+          "gpu_peak_allocated_bytes": 1316175872,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 80,
+          "input_tokens": 18070,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.128001,
+          "latency_p95_s": 1.133715,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 478,
+          "preference_satisfied": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 6,
+            "rate": 0.75,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 13,
+            "rate": 0.8125,
+            "total": 16
+          }
+        },
+        "missing": {
+          "batch_wall_s": 0.7573400999999649,
+          "common_rules_respected": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "decoder_forwards": 16,
+          "environment_valid_calls": {
+            "count": 16,
+            "rate": 1.0,
+            "total": 16
+          },
+          "episodes": 8,
+          "episodes_per_s": 10.563285900218899,
+          "evidence_coverage_mean": 1.0,
+          "gpu_peak_allocated_bytes": 1280727552,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 16,
+            "rate": 1.0,
+            "total": 16
+          },
+          "information_rows_returned": 0,
+          "input_tokens": 4574,
+          "justified_clarification": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "latency_median_s": 0.3675485,
+          "latency_p95_s": 0.368,
+          "model_calls": 16,
+          "output_tokens": 48,
+          "peak_context_tokens": 300,
+          "preference_satisfied": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "source_rows_processed": 0,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 16,
+            "rate": 1.0,
+            "total": 16
+          },
+          "success": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "tool_calls": 16,
+          "tool_successes": 16,
+          "unnecessary_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "verification_windows": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          }
+        },
+        "reference": {
+          "batch_wall_s": 2.196925199999896,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.6414530635819458,
+          "evidence_coverage_mean": 0.9375,
+          "gpu_peak_allocated_bytes": 1306337280,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 16208,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.087878,
+          "latency_p95_s": 1.146977,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 14,
+            "rate": 0.875,
+            "total": 16
+          }
+        },
+        "sessions-1": {
+          "batch_wall_s": 8.706633999999212,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 0.9188395882956288,
+          "evidence_coverage_mean": 0.9375,
+          "gpu_peak_allocated_bytes": 1273945088,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 16208,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.1163954999999999,
+          "latency_p95_s": 1.202218,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 14,
+            "rate": 0.875,
+            "total": 16
+          }
+        },
+        "sessions-8": {
+          "batch_wall_s": 1.9317615999998452,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 4.141297766764098,
+          "evidence_coverage_mean": 0.9375,
+          "gpu_peak_allocated_bytes": 1370361856,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 16208,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.921903,
+          "latency_p95_s": 1.922301,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 14,
+            "rate": 0.875,
+            "total": 16
+          }
+        },
+        "transient": {
+          "batch_wall_s": 2.4993870999996943,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 54,
+          "environment_valid_calls": {
+            "count": 54,
+            "rate": 1.0,
+            "total": 54
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.200784704378517,
+          "evidence_coverage_mean": 0.9375,
+          "gpu_peak_allocated_bytes": 1310552576,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 54,
+            "rate": 1.0,
+            "total": 54
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 19393,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.2384895,
+          "latency_p95_s": 1.251735,
+          "model_calls": 54,
+          "output_tokens": 178,
+          "peak_context_tokens": 450,
+          "preference_satisfied": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 54,
+            "rate": 1.0,
+            "total": 54
+          },
+          "success": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "tool_calls": 54,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 14,
+            "rate": 0.875,
+            "total": 16
+          }
+        },
+        "volume-4096": {
+          "batch_wall_s": 2.1944625000005544,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.6455396253059593,
+          "evidence_coverage_mean": 0.9375,
+          "gpu_peak_allocated_bytes": 1306337280,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 16208,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.0857875,
+          "latency_p95_s": 1.103631,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "source_rows_processed": 90112,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 14,
+            "rate": 0.875,
+            "total": 16
+          }
+        },
+        "volume-65536": {
+          "batch_wall_s": 2.268786700000419,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.5261137593933016,
+          "evidence_coverage_mean": 0.9375,
+          "gpu_peak_allocated_bytes": 1306337280,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 16208,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.1201444999999999,
+          "latency_p95_s": 1.126453,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "source_rows_processed": 1441792,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 14,
+            "rate": 0.875,
+            "total": 16
+          }
+        }
+      },
+      "by_family": {
+        "fx_reconciliation": {
+          "batch_wall_s": 14.938770999999178,
+          "common_rules_respected": {
+            "count": 40,
+            "rate": 1.0,
+            "total": 40
+          },
+          "decoder_forwards": 232,
+          "environment_valid_calls": {
+            "count": 232,
+            "rate": 1.0,
+            "total": 232
+          },
+          "episodes": 40,
+          "episodes_per_s": 2.677596436815465,
+          "evidence_coverage_mean": 0.9875,
+          "gpu_peak_allocated_bytes": 1370361856,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 232,
+            "rate": 1.0,
+            "total": 232
+          },
+          "information_rows_returned": 148,
+          "input_tokens": 83672,
+          "justified_clarification": {
+            "count": 4,
+            "rate": 1.0,
+            "total": 4
+          },
+          "latency_median_s": 1.133467,
+          "latency_p95_s": 1.92176,
+          "model_calls": 232,
+          "output_tokens": 736,
+          "peak_context_tokens": 477,
+          "preference_satisfied": {
+            "count": 38,
+            "rate": 0.95,
+            "total": 40
+          },
+          "premature_finish": {
+            "count": 2,
+            "rate": 0.05,
+            "total": 40
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 38,
+            "rate": 0.95,
+            "total": 40
+          },
+          "source_rows_processed": 838400,
+          "status_counts": {
+            "completed": 40
+          },
+          "structured_arguments_valid": {
+            "count": 232,
+            "rate": 1.0,
+            "total": 232
+          },
+          "success": {
+            "count": 36,
+            "rate": 0.9,
+            "total": 40
+          },
+          "tool_calls": 232,
+          "tool_successes": 228,
+          "unnecessary_clarification": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 36
+          },
+          "verification_windows": {
+            "count": 74,
+            "rate": 0.9736842105263158,
+            "total": 76
+          }
+        },
+        "local_day_attribution": {
+          "batch_wall_s": 14.300675799999226,
+          "common_rules_respected": {
+            "count": 31,
+            "rate": 0.775,
+            "total": 40
+          },
+          "decoder_forwards": 213,
+          "environment_valid_calls": {
+            "count": 213,
+            "rate": 1.0,
+            "total": 213
+          },
+          "episodes": 40,
+          "episodes_per_s": 2.797070611166653,
+          "evidence_coverage_mean": 0.885,
+          "gpu_peak_allocated_bytes": 1370361856,
+          "gpu_peak_reserved_bytes": 1570766848,
+          "grounded_calls": {
+            "count": 213,
+            "rate": 1.0,
+            "total": 213
+          },
+          "information_rows_returned": 148,
+          "input_tokens": 75961,
+          "justified_clarification": {
+            "count": 4,
+            "rate": 1.0,
+            "total": 4
+          },
+          "latency_median_s": 1.0681965,
+          "latency_p95_s": 1.922104,
+          "model_calls": 213,
+          "output_tokens": 679,
+          "peak_context_tokens": 478,
+          "preference_satisfied": {
+            "count": 31,
+            "rate": 0.775,
+            "total": 40
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 40
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 31,
+            "rate": 0.775,
+            "total": 40
+          },
+          "source_rows_processed": 698656,
+          "status_counts": {
+            "completed": 40
+          },
+          "structured_arguments_valid": {
+            "count": 213,
+            "rate": 1.0,
+            "total": 213
+          },
+          "success": {
+            "count": 31,
+            "rate": 0.775,
+            "total": 40
+          },
+          "tool_calls": 213,
+          "tool_successes": 200,
+          "unnecessary_clarification": {
+            "count": 9,
+            "rate": 0.25,
+            "total": 36
+          },
+          "verification_windows": {
+            "count": 57,
+            "rate": 0.75,
+            "total": 76
+          }
+        }
+      },
+      "challenging": {
+        "episodes": 0
+      },
+      "overall": {
+        "batch_wall_s": 27.30768519999856,
+        "common_rules_respected": {
+          "count": 71,
+          "rate": 0.8875,
+          "total": 80
+        },
+        "decoder_forwards": 445,
+        "environment_valid_calls": {
+          "count": 445,
+          "rate": 1.0,
+          "total": 445
+        },
+        "episodes": 80,
+        "episodes_per_s": 2.9295782273044595,
+        "evidence_coverage_mean": 0.93625,
+        "gpu_peak_allocated_bytes": 1370361856,
+        "gpu_peak_reserved_bytes": 1570766848,
+        "grounded_calls": {
+          "count": 445,
+          "rate": 1.0,
+          "total": 445
+        },
+        "information_rows_returned": 296,
+        "input_tokens": 159633,
+        "justified_clarification": {
+          "count": 8,
+          "rate": 1.0,
+          "total": 8
+        },
+        "latency_median_s": 1.11987,
+        "latency_p95_s": 1.921854,
+        "model_calls": 445,
+        "output_tokens": 1415,
+        "peak_context_tokens": 478,
+        "preference_satisfied": {
+          "count": 69,
+          "rate": 0.8625,
+          "total": 80
+        },
+        "premature_finish": {
+          "count": 2,
+          "rate": 0.025,
+          "total": 80
+        },
+        "relevant_source_verification": {
+          "count": 0,
+          "rate": null,
+          "total": 0
+        },
+        "required_evidence_complete": {
+          "count": 69,
+          "rate": 0.8625,
+          "total": 80
+        },
+        "source_rows_processed": 1537056,
+        "status_counts": {
+          "completed": 80
+        },
+        "structured_arguments_valid": {
+          "count": 445,
+          "rate": 1.0,
+          "total": 445
+        },
+        "success": {
+          "count": 67,
+          "rate": 0.8375,
+          "total": 80
+        },
+        "tool_calls": 445,
+        "tool_successes": 428,
+        "unnecessary_clarification": {
+          "count": 9,
+          "rate": 0.125,
+          "total": 72
+        },
+        "verification_windows": {
+          "count": 131,
+          "rate": 0.8618421052631579,
+          "total": 152
+        }
+      }
+    },
+    "sft": {
+      "artifact": {
+        "adapter_sha256": "caf3ed90a9ccf90bf20009680fa5c76e8b97490897b8c966707017e1062f4a6b",
+        "config_sha256": "84a63597694865720254707a654bae9b931c5e7aefc76f3e237de7b86cd58434",
+        "hardware": {
+          "cuda": "12.8",
+          "device": "cuda",
+          "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+          "gpu_peak_allocated_bytes": 4490908160,
+          "gpu_peak_reserved_bytes": 5268045824,
+          "platform": "Windows-11-10.0.26300-SP0",
+          "python": "3.13.1"
+        },
+        "parent_adapter_sha256": "6138c6658e1a947457f096d3ec86f390851a82020510178f33278d44ecf0474e",
+        "runner": "model",
+        "seed": 3407,
+        "stage": "sft",
+        "training": {
+          "available_examples": 626,
+          "examples_seen": 776,
+          "field_tokens": 2526,
+          "input_tokens": 288297,
+          "optimizer_updates": 388,
+          "steps": 388
+        }
+      },
+      "by_cell": {
+        "deep": {
+          "batch_wall_s": 2.5601841999996395,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 53,
+          "environment_valid_calls": {
+            "count": 53,
+            "rate": 1.0,
+            "total": 53
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.124775162662564,
+          "evidence_coverage_mean": 0.825,
+          "gpu_peak_allocated_bytes": 1313124864,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 53,
+            "rate": 1.0,
+            "total": 53
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 19550,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.2681179999999999,
+          "latency_p95_s": 1.337723,
+          "model_calls": 53,
+          "output_tokens": 167,
+          "peak_context_tokens": 460,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "source_rows_processed": 928,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 53,
+            "rate": 1.0,
+            "total": 53
+          },
+          "success": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "tool_calls": 53,
+          "tool_successes": 52,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 17,
+            "rate": 0.7083333333333334,
+            "total": 24
+          }
+        },
+        "information-4": {
+          "batch_wall_s": 2.1622467999995933,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.6998551691700987,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1311199744,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 48,
+          "input_tokens": 17006,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.0703304999999999,
+          "latency_p95_s": 1.114023,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 450,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "information-8": {
+          "batch_wall_s": 2.287347899999986,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.4975003146657526,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1316593664,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 80,
+          "input_tokens": 18070,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.1368805000000002,
+          "latency_p95_s": 1.156281,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 478,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 4,
+            "rate": 0.5,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "missing": {
+          "batch_wall_s": 0.5908370000006471,
+          "common_rules_respected": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "decoder_forwards": 16,
+          "environment_valid_calls": {
+            "count": 16,
+            "rate": 1.0,
+            "total": 16
+          },
+          "episodes": 8,
+          "episodes_per_s": 13.54011343228545,
+          "evidence_coverage_mean": 1.0,
+          "gpu_peak_allocated_bytes": 1280858624,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 16,
+            "rate": 1.0,
+            "total": 16
+          },
+          "information_rows_returned": 0,
+          "input_tokens": 4574,
+          "justified_clarification": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "latency_median_s": 0.289029,
+          "latency_p95_s": 0.300581,
+          "model_calls": 16,
+          "output_tokens": 48,
+          "peak_context_tokens": 300,
+          "preference_satisfied": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "source_rows_processed": 0,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 16,
+            "rate": 1.0,
+            "total": 16
+          },
+          "success": {
+            "count": 8,
+            "rate": 1.0,
+            "total": 8
+          },
+          "tool_calls": 16,
+          "tool_successes": 16,
+          "unnecessary_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "verification_windows": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          }
+        },
+        "reference": {
+          "batch_wall_s": 1.93401300000005,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 4.136476848914559,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1307156480,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 16208,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 0.9592700000000001,
+          "latency_p95_s": 0.987457,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "sessions-1": {
+          "batch_wall_s": 8.718249300000025,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 0.9176154207932523,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1273793536,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 16208,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.1077785,
+          "latency_p95_s": 1.17881,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "sessions-8": {
+          "batch_wall_s": 2.0401794999997946,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.9212235982181007,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1370492928,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 16208,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 2.028591,
+          "latency_p95_s": 2.028949,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "transient": {
+          "batch_wall_s": 2.6239770000001954,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 54,
+          "environment_valid_calls": {
+            "count": 54,
+            "rate": 1.0,
+            "total": 54
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.04880721134347,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1311199744,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 54,
+            "rate": 1.0,
+            "total": 54
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 19393,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.3011840000000001,
+          "latency_p95_s": 1.334496,
+          "model_calls": 54,
+          "output_tokens": 178,
+          "peak_context_tokens": 450,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "source_rows_processed": 704,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 54,
+            "rate": 1.0,
+            "total": 54
+          },
+          "success": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "tool_calls": 54,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "volume-4096": {
+          "batch_wall_s": 2.228571899999224,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.589742830376164,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1307156480,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 16208,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.1038975,
+          "latency_p95_s": 1.141631,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "source_rows_processed": 90112,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        },
+        "volume-65536": {
+          "batch_wall_s": 2.1989788999990196,
+          "common_rules_respected": {
+            "count": 7,
+            "rate": 0.875,
+            "total": 8
+          },
+          "decoder_forwards": 46,
+          "environment_valid_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "episodes": 8,
+          "episodes_per_s": 3.6380521886788304,
+          "evidence_coverage_mean": 0.875,
+          "gpu_peak_allocated_bytes": 1307156480,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "information_rows_returned": 24,
+          "input_tokens": 16208,
+          "justified_clarification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "latency_median_s": 1.089869,
+          "latency_p95_s": 1.096746,
+          "model_calls": 46,
+          "output_tokens": 146,
+          "peak_context_tokens": 429,
+          "preference_satisfied": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "premature_finish": {
+            "count": 2,
+            "rate": 0.25,
+            "total": 8
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "source_rows_processed": 1441792,
+          "status_counts": {
+            "completed": 8
+          },
+          "structured_arguments_valid": {
+            "count": 46,
+            "rate": 1.0,
+            "total": 46
+          },
+          "success": {
+            "count": 5,
+            "rate": 0.625,
+            "total": 8
+          },
+          "tool_calls": 46,
+          "tool_successes": 45,
+          "unnecessary_clarification": {
+            "count": 1,
+            "rate": 0.125,
+            "total": 8
+          },
+          "verification_windows": {
+            "count": 12,
+            "rate": 0.75,
+            "total": 16
+          }
+        }
+      },
+      "by_family": {
+        "fx_reconciliation": {
+          "batch_wall_s": 15.16257289999885,
+          "common_rules_respected": {
+            "count": 40,
+            "rate": 1.0,
+            "total": 40
+          },
+          "decoder_forwards": 232,
+          "environment_valid_calls": {
+            "count": 232,
+            "rate": 1.0,
+            "total": 232
+          },
+          "episodes": 40,
+          "episodes_per_s": 2.6380747030078937,
+          "evidence_coverage_mean": 0.9400000000000001,
+          "gpu_peak_allocated_bytes": 1370492928,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 232,
+            "rate": 1.0,
+            "total": 232
+          },
+          "information_rows_returned": 148,
+          "input_tokens": 83672,
+          "justified_clarification": {
+            "count": 4,
+            "rate": 1.0,
+            "total": 4
+          },
+          "latency_median_s": 1.1415215,
+          "latency_p95_s": 2.028435,
+          "model_calls": 232,
+          "output_tokens": 736,
+          "peak_context_tokens": 477,
+          "preference_satisfied": {
+            "count": 31,
+            "rate": 0.775,
+            "total": 40
+          },
+          "premature_finish": {
+            "count": 9,
+            "rate": 0.225,
+            "total": 40
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 31,
+            "rate": 0.775,
+            "total": 40
+          },
+          "source_rows_processed": 838400,
+          "status_counts": {
+            "completed": 40
+          },
+          "structured_arguments_valid": {
+            "count": 232,
+            "rate": 1.0,
+            "total": 232
+          },
+          "success": {
+            "count": 28,
+            "rate": 0.7,
+            "total": 40
+          },
+          "tool_calls": 232,
+          "tool_successes": 228,
+          "unnecessary_clarification": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 36
+          },
+          "verification_windows": {
+            "count": 66,
+            "rate": 0.868421052631579,
+            "total": 76
+          }
+        },
+        "local_day_attribution": {
+          "batch_wall_s": 14.22219209999912,
+          "common_rules_respected": {
+            "count": 31,
+            "rate": 0.775,
+            "total": 40
+          },
+          "decoder_forwards": 213,
+          "environment_valid_calls": {
+            "count": 213,
+            "rate": 1.0,
+            "total": 213
+          },
+          "episodes": 40,
+          "episodes_per_s": 2.8125059567998996,
+          "evidence_coverage_mean": 0.825,
+          "gpu_peak_allocated_bytes": 1370492928,
+          "gpu_peak_reserved_bytes": 1549795328,
+          "grounded_calls": {
+            "count": 213,
+            "rate": 1.0,
+            "total": 213
+          },
+          "information_rows_returned": 148,
+          "input_tokens": 75961,
+          "justified_clarification": {
+            "count": 4,
+            "rate": 1.0,
+            "total": 4
+          },
+          "latency_median_s": 1.0663605,
+          "latency_p95_s": 2.02874,
+          "model_calls": 213,
+          "output_tokens": 679,
+          "peak_context_tokens": 478,
+          "preference_satisfied": {
+            "count": 22,
+            "rate": 0.55,
+            "total": 40
+          },
+          "premature_finish": {
+            "count": 9,
+            "rate": 0.225,
+            "total": 40
+          },
+          "relevant_source_verification": {
+            "count": 0,
+            "rate": null,
+            "total": 0
+          },
+          "required_evidence_complete": {
+            "count": 22,
+            "rate": 0.55,
+            "total": 40
+          },
+          "source_rows_processed": 698656,
+          "status_counts": {
+            "completed": 40
+          },
+          "structured_arguments_valid": {
+            "count": 213,
+            "rate": 1.0,
+            "total": 213
+          },
+          "success": {
+            "count": 21,
+            "rate": 0.525,
+            "total": 40
+          },
+          "tool_calls": 213,
+          "tool_successes": 200,
+          "unnecessary_clarification": {
+            "count": 9,
+            "rate": 0.25,
+            "total": 36
+          },
+          "verification_windows": {
+            "count": 47,
+            "rate": 0.618421052631579,
+            "total": 76
+          }
+        }
+      },
+      "challenging": {
+        "episodes": 0
+      },
+      "overall": {
+        "batch_wall_s": 27.344585499998175,
+        "common_rules_respected": {
+          "count": 71,
+          "rate": 0.8875,
+          "total": 80
+        },
+        "decoder_forwards": 445,
+        "environment_valid_calls": {
+          "count": 445,
+          "rate": 1.0,
+          "total": 445
+        },
+        "episodes": 80,
+        "episodes_per_s": 2.925624891992067,
+        "evidence_coverage_mean": 0.8825,
+        "gpu_peak_allocated_bytes": 1370492928,
+        "gpu_peak_reserved_bytes": 1549795328,
+        "grounded_calls": {
+          "count": 445,
+          "rate": 1.0,
+          "total": 445
+        },
+        "information_rows_returned": 296,
+        "input_tokens": 159633,
+        "justified_clarification": {
+          "count": 8,
+          "rate": 1.0,
+          "total": 8
+        },
+        "latency_median_s": 1.1137725,
+        "latency_p95_s": 2.02854,
+        "model_calls": 445,
+        "output_tokens": 1415,
+        "peak_context_tokens": 478,
+        "preference_satisfied": {
+          "count": 53,
+          "rate": 0.6625,
+          "total": 80
+        },
+        "premature_finish": {
+          "count": 18,
+          "rate": 0.225,
+          "total": 80
+        },
+        "relevant_source_verification": {
+          "count": 0,
+          "rate": null,
+          "total": 0
+        },
+        "required_evidence_complete": {
+          "count": 53,
+          "rate": 0.6625,
+          "total": 80
+        },
+        "source_rows_processed": 1537056,
+        "status_counts": {
+          "completed": 80
+        },
+        "structured_arguments_valid": {
+          "count": 445,
+          "rate": 1.0,
+          "total": 445
+        },
+        "success": {
+          "count": 49,
+          "rate": 0.6125,
+          "total": 80
+        },
+        "tool_calls": 445,
+        "tool_successes": 428,
+        "unnecessary_clarification": {
+          "count": 9,
+          "rate": 0.125,
+          "total": 72
+        },
+        "verification_windows": {
+          "count": 113,
+          "rate": 0.743421052631579,
+          "total": 152
+        }
+      }
+    }
+  },
+  "optional_methods_completed": [],
+  "panel": "robustness",
+  "required_complete": true
+}

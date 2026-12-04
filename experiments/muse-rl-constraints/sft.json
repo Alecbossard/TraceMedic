@@ -1,0 +1,17 @@
+{
+  "model_id": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "seed": 3407,
+  "max_context": 3072,
+  "max_turns": 14,
+  "sft_epochs": 2,
+  "sft_steps": 300,
+  "sft_batch": 2,
+  "sft_lr": 0.00014,
+  "rl_groups": 24,
+  "group_size": 4,
+  "rl_batch": 2,
+  "rl_lr": 0.000055,
+  "temperature": 1.55,
+  "verification_bonus": 0.4
+}

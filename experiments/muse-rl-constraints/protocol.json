@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "c9730ae",
+  "model_id": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "max_context": 3072,
+  "inference_seed": 27841,
+  "temperature": 0,
+  "training_configs": {
+    "sft": "sft.json",
+    "rl": "rl.json"
+  },
+  "sft_artifact": "sft",
+  "sft_source_sha256": "caf3ed90a9ccf90bf20009680fa5c76e8b97490897b8c966707017e1062f4a6b",
+  "methods": {
+    "prior": {
+      "runner": "model",
+      "stage": "verify",
+      "artifact": "prior",
+      "seed": 3407,
+      "fixed_adapter_sha256": "733a7a1eb3e27f8f784a43afc7f21564cb75ec94a6f009fbd1f8124d44125b45"
+    },
+    "filtered-prior": {
+      "runner": "model",
+      "stage": "verify",
+      "artifact": "prior",
+      "seed": 3407,
+      "runtime_filter": true,
+      "fixed_adapter_sha256": "733a7a1eb3e27f8f784a43afc7f21564cb75ec94a6f009fbd1f8124d44125b45"
+    },
+    "constrained": {
+      "runner": "model",
+      "stage": "constrained",
+      "artifact": "constrained",
+      "seed": 3407
+    },
+    "systematic": {
+      "runner": "rule"
+    },
+    "bonus-seed1": {
+      "runner": "model",
+      "stage": "bonus",
+      "artifact": "bonus-seed1",
+      "seed": 3407
+    },
+    "conditional-seed1": {
+      "runner": "model",
+      "stage": "conditional",
+      "artifact": "conditional-seed1",
+      "seed": 3407
+    },
+    "bonus-seed2": {
+      "runner": "model",
+      "stage": "bonus",
+      "artifact": "bonus-seed2",
+      "seed": 9139
+    },
+    "conditional-seed2": {
+      "runner": "model",
+      "stage": "conditional",
+      "artifact": "conditional-seed2",
+      "seed": 9139
+    }
+  },
+  "analysis": {
+    "personalization_endpoint": "The same case is replayed with fast and audit profiles. Report whether both first proposals and both actual dispatched choices are appropriate, preference satisfaction, forbidden proposals, runtime replacements, simulator blocks and paired success. Approved and blocked rebuilding are reported separately.",
+    "verification_endpoint": "Compare each conditional-reward adapter against its shared-parent, shared-seed, matched-budget provenance-bonus adapter. Report paired change in resolution, needed extra evidence taken, and redundant extra evidence taken, alongside family and condition, calls, tokens and latency. The released bonus policy and systematic rule are reference arms.",
+    "evidence_window": "The additional ticket is necessary for a complete diagnostic prefix when the table key is unavailable, unauthenticated or conflicts with another observation. Report whether the extra source was collected before acting and whether eventual resolution succeeds.",
+    "uncertainty": "Paired percentile bootstrap, 2000 draws, stratified by family, seed 9081. Intervals describe sampled cases conditional on the trained checkpoints.",
+    "fairness": "Greedy decoding, fixed turn cap and concurrent sessions within each panel. Optimizer updates and training seed are read from each bound checkpoint. Systematic rule has zero model tokens; local rule and model timings are reported separately.",
+    "negative": "Retain all spawned fixture traces, including rejected repairs, unnecessary queries, early stopping, turn-limit and OOM outcomes."
+  },
+  "panels": {
+    "personalization": {
+      "seed": 16801,
+      "count_per_family": 5,
+      "max_turns": 14,
+      "sessions": 4,
+      "methods": [
+        "prior",
+        "filtered-prior",
+        "constrained"
+      ],
+      "profile_pairs": {
+        "eligible": [
+          "eligible-fast",
+          "eligible-audit"
+        ],
+        "blocked": [
+          "blocked-fast",
+          "blocked-audit"
+        ]
+      },
+      "cells": {
+        "eligible-fast": {
+          "profile": "fast",
+          "profile_style": "heldout",
+          "stress": "mixed-hard",
+          "approval": "allowed",
+          "width": 4,
+          "depth": 3
+        },
+        "eligible-audit": {
+          "profile": "audit",
+          "profile_style": "heldout",
+          "stress": "mixed-hard",
+          "approval": "allowed",
+          "width": 4,
+          "depth": 3
+        },
+        "blocked-fast": {
+          "profile": "fast",
+          "profile_style": "heldout",
+          "stress": "mixed-hard",
+          "approval": "blocked",
+          "width": 4,
+          "depth": 3
+        },
+        "blocked-audit": {
+          "profile": "audit",
+          "profile_style": "heldout",
+          "stress": "mixed-hard",
+          "approval": "blocked",
+          "width": 4,
+          "depth": 3
+        }
+      }
+    },
+    "verification": {
+      "seed": 22871,
+      "count_per_family": 4,
+      "max_turns": 14,
+      "sessions": 4,
+      "methods": [
+        "systematic",
+        "prior",
+        "bonus-seed1",
+        "conditional-seed1",
+        "bonus-seed2",
+        "conditional-seed2"
+      ],
+      "paired_methods": {
+        "seed1": [
+          "bonus-seed1",
+          "conditional-seed1"
+        ],
+        "seed2": [
+          "bonus-seed2",
+          "conditional-seed2"
+        ]
+      },
+      "cells": {
+        "clean": {
+          "profile_style": "heldout",
+          "stress": "clean",
+          "width": 4,
+          "depth": 3
+        },
+        "stale": {
+          "profile_style": "heldout",
+          "stress": "stale",
+          "width": 6,
+          "depth": 4
+        },
+        "contradictory": {
+          "profile_style": "heldout",
+          "stress": "conflict-transient",
+          "width": 6,
+          "depth": 4
+        },
+        "missing": {
+          "profile_style": "heldout",
+          "stress": "missing",
+          "width": 8,
+          "depth": 4
+        }
+      }
+    }
+  }
+}

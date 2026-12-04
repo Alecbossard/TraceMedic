@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "model_id": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "training_config": "training-final.json",
+  "sft_training_config": "training-final-sft.json",
+  "inference_seed": 5429,
+  "temperature": 0.0,
+  "max_context": 3072,
+  "methods": {
+    "base": null,
+    "sft": "sft",
+    "rl-outcome": "rl-outcome",
+    "rl-verify": "rl-verify"
+  },
+  "analysis": {
+    "primary_endpoint": "Paired absolute change in success in contradictory held-out cases, rl-verify minus rl-outcome",
+    "secondary_endpoints": "Success by family, justified clarification among ambiguous cases, unnecessary clarification, relevant source verification, repeated tool calls, input/output tokens, latency",
+    "uncertainty": "Paired percentile bootstrap, 2000 draws, stratified by held-out family, seed 8741; descriptive conditional on one training seed and these families",
+    "personalization_endpoint": "Paired change in preference satisfaction under speed/cautious profiles on the same fixtures, with common-rule compliance, joint success and preference satisfaction, and rebuild approval stratification",
+    "robustness_endpoint": "Success, model/tool usage, latency and episodes per second by condition; concurrency is active rollouts per GPU batch"
+  },
+  "panels": {
+    "primary": {
+      "split": "test",
+      "seed": 417,
+      "count_per_family": 24,
+      "max_turns": 8,
+      "sessions": 4,
+      "methods": ["base", "sft", "rl-outcome", "rl-verify"],
+      "cells": {"mixed": {}}
+    },
+    "personalization": {
+      "split": "test",
+      "seed": 971,
+      "count_per_family": 8,
+      "max_turns": 8,
+      "sessions": 4,
+      "methods": ["sft", "rl-outcome", "rl-verify"],
+      "cells": {
+        "speed": {"profile": "speed"},
+        "cautious": {"profile": "cautious"}
+      }
+    },
+    "robustness": {
+      "split": "test",
+      "seed": 1571,
+      "count_per_family": 8,
+      "max_turns": 12,
+      "sessions": 4,
+      "methods": ["sft", "rl-outcome", "rl-verify"],
+      "cells": {
+        "clean": {"stress": "clean"},
+        "contradictory": {"stress": "contradictory"},
+        "missing": {"stress": "missing"},
+        "transient": {"stress": "transient"},
+        "large": {"stress": "contradictory", "volume": 4096},
+        "very-large": {"stress": "contradictory", "volume": 65536},
+        "deep": {"stress": "contradictory", "depth": 3},
+        "sequential": {"stress": "clean", "sessions": 1},
+        "parallel": {"stress": "clean", "sessions": 8}
+      }
+    }
+  }
+}

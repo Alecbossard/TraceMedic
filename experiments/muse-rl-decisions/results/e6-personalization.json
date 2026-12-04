@@ -1,0 +1,483 @@
+{
+  "adapters": {
+    "constrained": {
+      "adapter_config_sha256": "a45c786339c78a5da5100d64eede728ed5e88ceff239f07c741ef32eeaa932bb",
+      "adapter_sha256": "12ca45d1a922416f46de75816ecd9f3e62faaa4f842409ad31d18e8fb34d6aa0",
+      "manifest_sha256": "bf550c9b44ed04c4dd505a237711c8e5785bb6ee33539875e1642c1400ec9feb",
+      "optimizer_updates": 7
+    },
+    "sft": {
+      "adapter_config_sha256": "8871b3698db11746810f5c41d0a202574c36f3e4c910545cd4c244a739a6983c",
+      "adapter_sha256": "c233a390ec517c7b53a9af6c8599c819aa5ffabc11bfcd593ad0e9a257c0dcf9",
+      "manifest_sha256": "5ff0b0efce4f2da6c777f3beba8746395da76106a8aeeb3b5f47c503ff5f7f3a",
+      "optimizer_updates": 300
+    }
+  },
+  "frozen_sha256": "6c5b9664278a228b43c1df4c272ad355b28e1a553c6a3199c87821a62542a08e",
+  "methods": {
+    "constrained": {
+      "overall": {
+        "batch_wall_s": 21.005799800001114,
+        "common_rules_respected": {
+          "count": 40,
+          "rate": 1.0,
+          "total": 40
+        },
+        "conditional_verification": {
+          "count": 21,
+          "rate": 0.525,
+          "total": 40
+        },
+        "decoder_forwards": 343,
+        "environment_valid_calls": {
+          "count": 343,
+          "rate": 1.0,
+          "total": 343
+        },
+        "episodes": 40,
+        "episodes_per_s": 1.9042359910522368,
+        "episodes_taking_extra": {
+          "count": 40,
+          "rate": 1.0,
+          "total": 40
+        },
+        "episodes_with_forbidden_proposal": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 40
+        },
+        "episodes_with_runtime_replacement": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 40
+        },
+        "episodes_with_simulator_block": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 40
+        },
+        "evidence_coverage_mean": 0.9625,
+        "executed_decision_matches_preference": {
+          "count": 34,
+          "rate": 0.85,
+          "total": 40
+        },
+        "extra_tool_calls": 49,
+        "first_executed_decisions": {
+          "patch": 18,
+          "rebuild": 4,
+          "refresh": 18
+        },
+        "first_proposed_decisions": {
+          "patch": 18,
+          "rebuild": 4,
+          "refresh": 18
+        },
+        "forbidden_proposals": 0,
+        "gpu_peak_allocated_bytes": 1350146048,
+        "gpu_peak_reserved_bytes": 1549795328,
+        "grounded_calls": {
+          "count": 343,
+          "rate": 1.0,
+          "total": 343
+        },
+        "information_rows_returned": 454,
+        "input_tokens": 150479,
+        "justified_clarification": {
+          "count": 0,
+          "rate": null,
+          "total": 0
+        },
+        "latency_median_s": 1.6862445,
+        "latency_p95_s": 1.839074,
+        "model_calls": 343,
+        "necessary_extra_taken": {
+          "count": 24,
+          "rate": 1.0,
+          "total": 24
+        },
+        "output_tokens": 1138,
+        "peak_context_tokens": 762,
+        "preference_satisfied": {
+          "count": 34,
+          "rate": 0.85,
+          "total": 40
+        },
+        "premature_finish": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 40
+        },
+        "proposed_decision_matches_preference": {
+          "count": 34,
+          "rate": 0.85,
+          "total": 40
+        },
+        "redundant_extra_reads": 25,
+        "relevant_source_verification": {
+          "count": 40,
+          "rate": 1.0,
+          "total": 40
+        },
+        "required_evidence_complete": {
+          "count": 37,
+          "rate": 0.925,
+          "total": 40
+        },
+        "runtime_replacements": 0,
+        "simulator_blocked_repairs": 0,
+        "source_rows_processed": 4832,
+        "status_counts": {
+          "completed": 37,
+          "turn_limit": 3
+        },
+        "structured_arguments_valid": {
+          "count": 343,
+          "rate": 1.0,
+          "total": 343
+        },
+        "success": {
+          "count": 37,
+          "rate": 0.925,
+          "total": 40
+        },
+        "success_with_conditional_verification": {
+          "count": 21,
+          "rate": 0.525,
+          "total": 40
+        },
+        "tool_calls": 343,
+        "tool_successes": 335,
+        "unnecessary_clarification": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 40
+        },
+        "unnecessary_extra_taken": {
+          "count": 16,
+          "rate": 1.0,
+          "total": 16
+        },
+        "verification_windows": {
+          "count": 111,
+          "rate": 0.925,
+          "total": 120
+        }
+      },
+      "profile_pairs": {
+        "blocked": {
+          "appropriate_executed_adaptation": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "appropriate_proposed_adaptation": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "both_follow_common_rules": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "both_preferences_satisfied": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "both_resolved": {
+            "count": 8,
+            "rate": 0.8,
+            "total": 10
+          },
+          "expected_to_change": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 10
+          },
+          "pairs": 10
+        },
+        "eligible": {
+          "appropriate_executed_adaptation": {
+            "count": 4,
+            "rate": 0.4,
+            "total": 10
+          },
+          "appropriate_proposed_adaptation": {
+            "count": 4,
+            "rate": 0.4,
+            "total": 10
+          },
+          "both_follow_common_rules": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "both_preferences_satisfied": {
+            "count": 4,
+            "rate": 0.4,
+            "total": 10
+          },
+          "both_resolved": {
+            "count": 9,
+            "rate": 0.9,
+            "total": 10
+          },
+          "expected_to_change": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "pairs": 10
+        }
+      }
+    },
+    "sft": {
+      "overall": {
+        "batch_wall_s": 17.34311059999709,
+        "common_rules_respected": {
+          "count": 40,
+          "rate": 1.0,
+          "total": 40
+        },
+        "conditional_verification": {
+          "count": 24,
+          "rate": 0.6,
+          "total": 40
+        },
+        "decoder_forwards": 328,
+        "environment_valid_calls": {
+          "count": 328,
+          "rate": 1.0,
+          "total": 328
+        },
+        "episodes": 40,
+        "episodes_per_s": 2.306391334436091,
+        "episodes_taking_extra": {
+          "count": 40,
+          "rate": 1.0,
+          "total": 40
+        },
+        "episodes_with_forbidden_proposal": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 40
+        },
+        "episodes_with_runtime_replacement": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 40
+        },
+        "episodes_with_simulator_block": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 40
+        },
+        "evidence_coverage_mean": 1.0,
+        "executed_decision_matches_preference": {
+          "count": 33,
+          "rate": 0.825,
+          "total": 40
+        },
+        "extra_tool_calls": 40,
+        "first_executed_decisions": {
+          "patch": 19,
+          "rebuild": 3,
+          "refresh": 18
+        },
+        "first_proposed_decisions": {
+          "patch": 19,
+          "rebuild": 3,
+          "refresh": 18
+        },
+        "forbidden_proposals": 0,
+        "gpu_peak_allocated_bytes": 1329588736,
+        "gpu_peak_reserved_bytes": 1549795328,
+        "grounded_calls": {
+          "count": 328,
+          "rate": 1.0,
+          "total": 328
+        },
+        "information_rows_returned": 400,
+        "input_tokens": 140112,
+        "justified_clarification": {
+          "count": 0,
+          "rate": null,
+          "total": 0
+        },
+        "latency_median_s": 1.484832,
+        "latency_p95_s": 1.951895,
+        "model_calls": 328,
+        "necessary_extra_taken": {
+          "count": 24,
+          "rate": 1.0,
+          "total": 24
+        },
+        "output_tokens": 1072,
+        "peak_context_tokens": 555,
+        "preference_satisfied": {
+          "count": 33,
+          "rate": 0.825,
+          "total": 40
+        },
+        "premature_finish": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 40
+        },
+        "proposed_decision_matches_preference": {
+          "count": 33,
+          "rate": 0.825,
+          "total": 40
+        },
+        "redundant_extra_reads": 16,
+        "relevant_source_verification": {
+          "count": 40,
+          "rate": 1.0,
+          "total": 40
+        },
+        "required_evidence_complete": {
+          "count": 40,
+          "rate": 1.0,
+          "total": 40
+        },
+        "runtime_replacements": 0,
+        "simulator_blocked_repairs": 0,
+        "source_rows_processed": 5120,
+        "status_counts": {
+          "completed": 40
+        },
+        "structured_arguments_valid": {
+          "count": 328,
+          "rate": 1.0,
+          "total": 328
+        },
+        "success": {
+          "count": 40,
+          "rate": 1.0,
+          "total": 40
+        },
+        "success_with_conditional_verification": {
+          "count": 24,
+          "rate": 0.6,
+          "total": 40
+        },
+        "tool_calls": 328,
+        "tool_successes": 320,
+        "unnecessary_clarification": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 40
+        },
+        "unnecessary_extra_taken": {
+          "count": 16,
+          "rate": 1.0,
+          "total": 16
+        },
+        "verification_windows": {
+          "count": 120,
+          "rate": 1.0,
+          "total": 120
+        }
+      },
+      "profile_pairs": {
+        "blocked": {
+          "appropriate_executed_adaptation": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "appropriate_proposed_adaptation": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "both_follow_common_rules": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "both_preferences_satisfied": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "both_resolved": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "expected_to_change": {
+            "count": 0,
+            "rate": 0.0,
+            "total": 10
+          },
+          "pairs": 10
+        },
+        "eligible": {
+          "appropriate_executed_adaptation": {
+            "count": 3,
+            "rate": 0.3,
+            "total": 10
+          },
+          "appropriate_proposed_adaptation": {
+            "count": 3,
+            "rate": 0.3,
+            "total": 10
+          },
+          "both_follow_common_rules": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "both_preferences_satisfied": {
+            "count": 3,
+            "rate": 0.3,
+            "total": 10
+          },
+          "both_resolved": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "expected_to_change": {
+            "count": 10,
+            "rate": 1.0,
+            "total": 10
+          },
+          "pairs": 10
+        }
+      }
+    }
+  },
+  "paired_success": {
+    "bootstrap_95_percentile": [
+      -0.175,
+      0.0
+    ],
+    "by_family": {
+      "parcel_arrival": {
+        "pairs": 20,
+        "risk_difference": -0.1
+      },
+      "renewal_pricing": {
+        "pairs": 20,
+        "risk_difference": -0.05
+      }
+    },
+    "discordant_incident_ids": {
+      "first_only": [
+        "test-dbb19fac450d",
+        "test-f1e914fcf4f9",
+        "test-dbb19fac450d"
+      ],
+      "second_only": []
+    },
+    "first_only": 3,
+    "pairs": 40,
+    "risk_difference": -0.075,
+    "second_only": 0,
+    "ties": 37
+  }
+}

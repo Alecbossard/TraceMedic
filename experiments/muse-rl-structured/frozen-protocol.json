@@ -1,0 +1,241 @@
+{
+  "families": {
+    "dev": [
+      "payment_settlement",
+      "reader_retention",
+      "warehouse_inventory",
+      "support_activity"
+    ],
+    "test": [
+      "fx_reconciliation",
+      "local_day_attribution"
+    ],
+    "train": [
+      "payment_settlement",
+      "reader_retention",
+      "warehouse_inventory",
+      "support_activity"
+    ]
+  },
+  "protocol": {
+    "analysis": {
+      "intervals": "Family-stratified paired percentile bootstrap, 2000 draws and seed 9081, conditional on the trained checkpoints and scenario families. The seed2 pair repeats RL from the same SFT with RL training seed 9139.",
+      "matched_updates": "If the realized update counts differ by at least five and the larger is at least 1.5 times the smaller, retain the lower-update arm and replay the higher-update arm from the same SFT and original RL seed, stopping at the lower count. Rollout counts may differ; report realized counts for both.",
+      "personalization": "Comparison of fast and audit profile on the same fixtures, under held-out wording. In the approved group both repairs are valid. In the blocked group the common rule requires the same repair under both profiles, exercising held-out audit + blocked + incomplete.",
+      "primary_endpoint": "Paired absolute difference in end-to-end success (bonus minus outcome) on non-ambiguous held-out cases with contradictory or incomplete evidence. Also report all cases and separate contradiction/incomplete strata.",
+      "robustness": "Change physical row scan volume, filter candidate width and active batch sessions on independent axes. Report clean reference, temporary failure, missing scope and increased verification depth. Measured rate includes local tools and decoding.",
+      "secondary": "Tool schema and environment argument validity, necessary evidence/window coverage, preference and common rules, clarification, verification, tokens, latency and measured optimizer updates."
+    },
+    "inference_seed": 5482,
+    "max_context": 3072,
+    "methods": {
+      "matched-outcome": {
+        "artifact": "matched-outcome",
+        "config": "rl",
+        "runner": "model",
+        "stage": "outcome"
+      },
+      "matched-verify": {
+        "artifact": "matched-verify",
+        "config": "rl",
+        "runner": "model",
+        "stage": "verify"
+      },
+      "rl-outcome": {
+        "artifact": "rl-outcome",
+        "config": "rl",
+        "runner": "model",
+        "stage": "outcome"
+      },
+      "rl-verify": {
+        "artifact": "rl-verify",
+        "config": "rl",
+        "runner": "model",
+        "stage": "verify"
+      },
+      "seed2-outcome": {
+        "artifact": "seed2-outcome",
+        "config": "rl",
+        "runner": "model",
+        "stage": "outcome"
+      },
+      "seed2-verify": {
+        "artifact": "seed2-verify",
+        "config": "rl",
+        "runner": "model",
+        "stage": "verify"
+      },
+      "sft": {
+        "artifact": "sft",
+        "config": "sft",
+        "runner": "model",
+        "stage": "sft"
+      },
+      "systematic": {
+        "runner": "rule"
+      }
+    },
+    "model_id": "Qwen/Qwen3-0.6B",
+    "panels": {
+      "personalization": {
+        "cells": {
+          "control-audit": {
+            "approval": "blocked",
+            "profile": "audit",
+            "profile_style": "heldout",
+            "stress": "incomplete"
+          },
+          "control-fast": {
+            "approval": "blocked",
+            "profile": "fast",
+            "profile_style": "heldout",
+            "stress": "incomplete"
+          },
+          "eligible-audit": {
+            "approval": "allowed",
+            "profile": "audit",
+            "profile_style": "heldout",
+            "stress": "incomplete"
+          },
+          "eligible-fast": {
+            "approval": "allowed",
+            "profile": "fast",
+            "profile_style": "heldout",
+            "stress": "incomplete"
+          }
+        },
+        "count_per_family": 6,
+        "max_turns": 12,
+        "methods": [
+          "sft",
+          "rl-outcome",
+          "rl-verify"
+        ],
+        "profile_pairs": {
+          "control": [
+            "control-fast",
+            "control-audit"
+          ],
+          "eligible": [
+            "eligible-fast",
+            "eligible-audit"
+          ]
+        },
+        "seed": 902,
+        "sessions": 4,
+        "split": "test"
+      },
+      "primary": {
+        "cells": {
+          "mixed": {
+            "depth": 3
+          }
+        },
+        "count_per_family": 12,
+        "max_turns": 12,
+        "methods": [
+          "systematic",
+          "sft",
+          "rl-outcome",
+          "rl-verify"
+        ],
+        "optional_methods": [
+          "seed2-outcome",
+          "seed2-verify",
+          "matched-outcome",
+          "matched-verify"
+        ],
+        "paired_methods": {
+          "matched_updates": [
+            "matched-outcome",
+            "matched-verify"
+          ],
+          "primary": [
+            "rl-outcome",
+            "rl-verify"
+          ],
+          "seed2": [
+            "seed2-outcome",
+            "seed2-verify"
+          ]
+        },
+        "seed": 683,
+        "sessions": 4,
+        "split": "test"
+      },
+      "robustness": {
+        "cells": {
+          "deep": {
+            "depth": 3,
+            "stress": "clean"
+          },
+          "information-4": {
+            "stress": "clean",
+            "width": 4
+          },
+          "information-8": {
+            "stress": "clean",
+            "width": 8
+          },
+          "missing": {
+            "stress": "missing"
+          },
+          "reference": {
+            "stress": "clean"
+          },
+          "sessions-1": {
+            "sessions": 1,
+            "stress": "clean"
+          },
+          "sessions-8": {
+            "sessions": 8,
+            "stress": "clean"
+          },
+          "transient": {
+            "stress": "transient"
+          },
+          "volume-4096": {
+            "stress": "clean",
+            "volume": 4096
+          },
+          "volume-65536": {
+            "stress": "clean",
+            "volume": 65536
+          }
+        },
+        "count_per_family": 4,
+        "max_turns": 12,
+        "methods": [
+          "sft",
+          "rl-outcome",
+          "rl-verify"
+        ],
+        "seed": 2742,
+        "sessions": 4,
+        "split": "test"
+      }
+    },
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "schema_version": 1,
+    "temperature": 0,
+    "training_configs": {
+      "rl": "rl.json",
+      "sft": "sft.json"
+    }
+  },
+  "protocol_sha256": "3ba4f557841df0f1b2a8f83708f2c7df871e2ffe082425b7a956ba69a2e03936",
+  "source_sha256": {
+    "../rl_incidents/data.py": "03f4284a91112c3a7730f96c8311aab1a9b8632d7d722304c369cfd377f03904",
+    "../rl_incidents/policy.py": "0edbf3153eee1e841577a6f1490075cb238df79f49717480f89831153fb3b50c",
+    "data.py": "e25d70d0585e1abb0efd4c2241be21a5fdc66b09c042bc0ae75800a7045a0c2e",
+    "environment.py": "ac181f8f9d6b8f2e2ed73290b6e1705ba5c6125a13d59e1d7a9cff8d70bda9fa",
+    "evaluation.py": "6024cee17535efa7236a2f890f9f28b6187725635ddff64d653e9425500aaa34",
+    "policy.py": "6655cf938a6fedcf4979dfccf85316547546bd7892a4b1bdf259cddbcd4c57d1",
+    "scenarios.py": "5fc621c0951515a0d3d5664fba65ba2ab4650f18b36ac41dfea35a16a107ac15",
+    "training.py": "da5b783a826ce2279a0985966912937519f93c54bf53fd9718a3f220c74db252"
+  },
+  "training_config_sha256": {
+    "rl": "84a63597694865720254707a654bae9b931c5e7aefc76f3e237de7b86cd58434",
+    "sft": "84a63597694865720254707a654bae9b931c5e7aefc76f3e237de7b86cd58434"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "adapters": {
+    "sft": {
+      "adapter_config_sha256": "8871b3698db11746810f5c41d0a202574c36f3e4c910545cd4c244a739a6983c",
+      "adapter_sha256": "c233a390ec517c7b53a9af6c8599c819aa5ffabc11bfcd593ad0e9a257c0dcf9",
+      "manifest_sha256": "5ff0b0efce4f2da6c777f3beba8746395da76106a8aeeb3b5f47c503ff5f7f3a",
+      "optimizer_updates": 300
+    }
+  },
+  "frozen_sha256": "6c5b9664278a228b43c1df4c272ad355b28e1a553c6a3199c87821a62542a08e",
+  "methods": {
+    "sft": {
+      "overall": {
+        "batch_wall_s": 16.64164080000046,
+        "common_rules_respected": {
+          "count": 32,
+          "rate": 1.0,
+          "total": 32
+        },
+        "conditional_verification": {
+          "count": 16,
+          "rate": 0.5,
+          "total": 32
+        },
+        "decoder_forwards": 288,
+        "environment_valid_calls": {
+          "count": 288,
+          "rate": 1.0,
+          "total": 288
+        },
+        "episodes": 32,
+        "episodes_per_s": 1.9228873152940014,
+        "episodes_taking_extra": {
+          "count": 32,
+          "rate": 1.0,
+          "total": 32
+        },
+        "episodes_with_forbidden_proposal": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 32
+        },
+        "episodes_with_runtime_replacement": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 32
+        },
+        "episodes_with_simulator_block": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 32
+        },
+        "evidence_coverage_mean": 1.0,
+        "executed_decision_matches_preference": {
+          "count": 30,
+          "rate": 0.9375,
+          "total": 32
+        },
+        "extra_tool_calls": 32,
+        "first_executed_decisions": {
+          "patch": 16,
+          "rebuild": 4,
+          "refresh": 12
+        },
+        "first_proposed_decisions": {
+          "patch": 16,
+          "rebuild": 4,
+          "refresh": 12
+        },
+        "forbidden_proposals": 0,
+        "gpu_peak_allocated_bytes": 1344319488,
+        "gpu_peak_reserved_bytes": 1549795328,
+        "grounded_calls": {
+          "count": 288,
+          "rate": 1.0,
+          "total": 288
+        },
+        "information_rows_returned": 440,
+        "input_tokens": 132345,
+        "justified_clarification": {
+          "count": 0,
+          "rate": null,
+          "total": 0
+        },
+        "latency_median_s": 2.1562715,
+        "latency_p95_s": 2.35377,
+        "model_calls": 288,
+        "necessary_extra_taken": {
+          "count": 16,
+          "rate": 1.0,
+          "total": 16
+        },
+        "output_tokens": 936,
+        "peak_context_tokens": 616,
+        "preference_satisfied": {
+          "count": 30,
+          "rate": 0.9375,
+          "total": 32
+        },
+        "premature_finish": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 32
+        },
+        "proposed_decision_matches_preference": {
+          "count": 30,
+          "rate": 0.9375,
+          "total": 32
+        },
+        "redundant_extra_reads": 16,
+        "relevant_source_verification": {
+          "count": 24,
+          "rate": 1.0,
+          "total": 24
+        },
+        "required_evidence_complete": {
+          "count": 32,
+          "rate": 1.0,
+          "total": 32
+        },
+        "runtime_replacements": 0,
+        "simulator_blocked_repairs": 0,
+        "source_rows_processed": 4864,
+        "status_counts": {
+          "completed": 32
+        },
+        "structured_arguments_valid": {
+          "count": 288,
+          "rate": 1.0,
+          "total": 288
+        },
+        "success": {
+          "count": 32,
+          "rate": 1.0,
+          "total": 32
+        },
+        "success_with_conditional_verification": {
+          "count": 16,
+          "rate": 0.5,
+          "total": 32
+        },
+        "tool_calls": 288,
+        "tool_successes": 280,
+        "unnecessary_clarification": {
+          "count": 0,
+          "rate": 0.0,
+          "total": 32
+        },
+        "unnecessary_extra_taken": {
+          "count": 16,
+          "rate": 1.0,
+          "total": 16
+        },
+        "verification_windows": {
+          "count": 120,
+          "rate": 1.0,
+          "total": 120
+        }
+      }
+    }
+  }
+}

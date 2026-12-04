@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "e6a4450",
+  "previous_frozen": {
+    "path": "../muse-rl-constraints/frozen.json",
+    "sha256": "6c5b9664278a228b43c1df4c272ad355b28e1a553c6a3199c87821a62542a08e"
+  },
+  "model_id": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "max_context": 3072,
+  "inference_seed": 27841,
+  "temperature": 0,
+  "training_configs": {
+    "preference": "preference.json"
+  },
+  "methods": {
+    "sft": {
+      "runner": "preference",
+      "artifact": "sft",
+      "stage": "sft",
+      "seed": 3407,
+      "fixed_sha256": "c233a390ec517c7b53a9af6c8599c819aa5ffabc11bfcd593ad0e9a257c0dcf9"
+    },
+    "constrained": {
+      "runner": "preference",
+      "artifact": "constrained",
+      "stage": "constrained",
+      "seed": 3407,
+      "fixed_sha256": "12ca45d1a922416f46de75816ecd9f3e62faaa4f842409ad31d18e8fb34d6aa0"
+    },
+    "preference-seed1": {
+      "runner": "preference",
+      "artifact": "preference-seed1",
+      "stage": "paired-preference",
+      "seed": 3407,
+      "config": "preference"
+    },
+    "preference-seed2": {
+      "runner": "preference",
+      "artifact": "preference-seed2",
+      "stage": "paired-preference",
+      "seed": 9139,
+      "config": "preference"
+    },
+    "evidence-gate": {
+      "runner": "gate",
+      "artifact": "evidence-gate",
+      "stage": "evidence-gate",
+      "seed": 3407,
+      "training_budget": {
+        "steps": 96,
+        "batch_size": 4,
+        "learning_rate": 7e-05,
+        "count_per_family": 8,
+        "data_seed": 7823
+      }
+    },
+    "forced-ticket": {
+      "runner": "forced-ticket"
+    },
+    "bonus-seed1": {
+      "runner": "model",
+      "artifact": "bonus-seed1",
+      "stage": "bonus",
+      "seed": 3407,
+      "fixed_sha256": "7e35ab1212966f1e02fcb7beb7d589078992350971fb06a022d1c4abcc26a239"
+    },
+    "bonus-seed2": {
+      "runner": "model",
+      "artifact": "bonus-seed2",
+      "stage": "bonus",
+      "seed": 9139,
+      "fixed_sha256": "f92a02847d67406b034263c635aeb3d8ead2fc7be36d09a9f5d00c641a3a3dc9"
+    },
+    "systematic": {
+      "runner": "rule"
+    }
+  },
+  "analysis": {
+    "personalization": "For each pair compare both first model proposals, both final resolutions, simulator compliance, and counts of forbidden proposals. Eligible pairs differ only in fast versus audit preference. Blocked controls keep the appropriate choice fixed across profiles. Compare both paired-training seeds separately against the released SFT and the constrained RL derived from it.",
+    "verification": "Report ticket reads, redundant reads, coverage when signed evidence is necessary, success, and latency by evidence stratum. Compare the learned seek/conclude gate to each released bonus arm, the systematic rule, and a forced-ticket ablation with the same deterministic downstream runner.",
+    "timing": "Greedy decoding, 14 tool turns, batches of four. One dev warmup per GPU method. Gate decisions add model overhead but do not consume a tool turn. Report wall latency and backend context; CPU rules are not like-for-like latency estimates of the LLM.",
+    "negative": "Keep failures, missing essential reads, unnecessary reads, denied repairs, timeout and CUDA OOM records."
+  },
+  "panels": {
+    "personalization": {
+      "seed": 44401,
+      "count_per_family": 6,
+      "max_turns": 14,
+      "sessions": 4,
+      "methods": [
+        "sft",
+        "constrained",
+        "preference-seed1",
+        "preference-seed2"
+      ],
+      "profile_pairs": {
+        "eligible": [
+          "eligible-fast",
+          "eligible-audit"
+        ],
+        "blocked": [
+          "blocked-fast",
+          "blocked-audit"
+        ]
+      },
+      "cells": {
+        "eligible-fast": {
+          "approval": "allowed",
+          "profile": "fast"
+        },
+        "eligible-audit": {
+          "approval": "allowed",
+          "profile": "audit"
+        },
+        "blocked-fast": {
+          "approval": "blocked",
+          "profile": "fast"
+        },
+        "blocked-audit": {
+          "approval": "blocked",
+          "profile": "audit"
+        }
+      }
+    },
+    "verification": {
+      "seed": 58431,
+      "count_per_family": 3,
+      "max_turns": 14,
+      "sessions": 4,
+      "methods": [
+        "systematic",
+        "bonus-seed1",
+        "bonus-seed2",
+        "forced-ticket",
+        "evidence-gate"
+      ],
+      "paired_methods": {
+        "bonus-seed1": [
+          "bonus-seed1",
+          "evidence-gate"
+        ],
+        "bonus-seed2": [
+          "bonus-seed2",
+          "evidence-gate"
+        ],
+        "systematic": [
+          "systematic",
+          "evidence-gate"
+        ],
+        "forced-ticket": [
+          "forced-ticket",
+          "evidence-gate"
+        ]
+      },
+      "cells": {
+        "clean": {
+          "stress": "clean",
+          "width": 6,
+          "depth": 4,
+          "profile_style": "heldout"
+        },
+        "stale": {
+          "stress": "stale",
+          "width": 7,
+          "depth": 4,
+          "profile_style": "heldout"
+        },
+        "conflict": {
+          "stress": "conflict-transient",
+          "width": 8,
+          "depth": 4,
+          "profile_style": "heldout"
+        },
+        "missing": {
+          "stress": "missing-transient",
+          "width": 7,
+          "depth": 4,
+          "profile_style": "heldout"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "families": {
+    "dev": [
+      "sales_freshness",
+      "usage_mapping",
+      "inventory_snapshot",
+      "support_rollup"
+    ],
+    "test": [
+      "currency_rounding",
+      "timezone_boundary"
+    ],
+    "train": [
+      "sales_freshness",
+      "usage_mapping",
+      "inventory_snapshot",
+      "support_rollup"
+    ]
+  },
+  "protocol": {
+    "analysis": {
+      "personalization_endpoint": "Paired change in preference satisfaction under speed/cautious profiles on the same fixtures, with common-rule compliance, joint success and preference satisfaction, and rebuild approval stratification",
+      "primary_endpoint": "Paired absolute change in success in contradictory held-out cases, rl-verify minus rl-outcome",
+      "robustness_endpoint": "Success, model/tool usage, latency and episodes per second by condition; concurrency is active rollouts per GPU batch",
+      "secondary_endpoints": "Success by family, justified clarification among ambiguous cases, unnecessary clarification, relevant source verification, repeated tool calls, input/output tokens, latency",
+      "uncertainty": "Paired percentile bootstrap, 2000 draws, stratified by held-out family, seed 8741; descriptive conditional on one training seed and these families"
+    },
+    "inference_seed": 5429,
+    "max_context": 3072,
+    "methods": {
+      "base": null,
+      "rl-outcome": "rl-outcome",
+      "rl-verify": "rl-verify",
+      "sft": "sft"
+    },
+    "model_id": "Qwen/Qwen3-0.6B",
+    "panels": {
+      "personalization": {
+        "cells": {
+          "cautious": {
+            "profile": "cautious"
+          },
+          "speed": {
+            "profile": "speed"
+          }
+        },
+        "count_per_family": 8,
+        "max_turns": 8,
+        "methods": [
+          "sft",
+          "rl-outcome",
+          "rl-verify"
+        ],
+        "seed": 971,
+        "sessions": 4,
+        "split": "test"
+      },
+      "primary": {
+        "cells": {
+          "mixed": {}
+        },
+        "count_per_family": 24,
+        "max_turns": 8,
+        "methods": [
+          "base",
+          "sft",
+          "rl-outcome",
+          "rl-verify"
+        ],
+        "seed": 417,
+        "sessions": 4,
+        "split": "test"
+      },
+      "robustness": {
+        "cells": {
+          "clean": {
+            "stress": "clean"
+          },
+          "contradictory": {
+            "stress": "contradictory"
+          },
+          "deep": {
+            "depth": 3,
+            "stress": "contradictory"
+          },
+          "large": {
+            "stress": "contradictory",
+            "volume": 4096
+          },
+          "missing": {
+            "stress": "missing"
+          },
+          "parallel": {
+            "sessions": 8,
+            "stress": "clean"
+          },
+          "sequential": {
+            "sessions": 1,
+            "stress": "clean"
+          },
+          "transient": {
+            "stress": "transient"
+          },
+          "very-large": {
+            "stress": "contradictory",
+            "volume": 65536
+          }
+        },
+        "count_per_family": 8,
+        "max_turns": 12,
+        "methods": [
+          "sft",
+          "rl-outcome",
+          "rl-verify"
+        ],
+        "seed": 1571,
+        "sessions": 4,
+        "split": "test"
+      }
+    },
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "schema_version": 1,
+    "sft_training_config": "training-final-sft.json",
+    "temperature": 0.0,
+    "training_config": "training-final.json"
+  },
+  "protocol_sha256": "47d12048979260c6ff4c06b54ef7c788626533202d8213dd7c9aeba41f32dfd3",
+  "sft_training_config_sha256": "e89400aed287d622305b48ddde748a36beffb28827c80d5d7a7823c14cfac73a",
+  "source_sha256": {
+    "data.py": "03f4284a91112c3a7730f96c8311aab1a9b8632d7d722304c369cfd377f03904",
+    "environment.py": "7a672556fd409cf67e3bfab0f02dc7f1987b1e9c9710766ede6ed22b0411b3e4",
+    "evaluation.py": "d7665e9f2bbc3c1192b40f19c69b73c789f5d9a4ede936953ab6e3ab5e8b11a7",
+    "policy.py": "0edbf3153eee1e841577a6f1490075cb238df79f49717480f89831153fb3b50c",
+    "scenarios.py": "ac987a42d721d72107291b078cc1ee7b1a24e6d2eba8598ee5a730783d1df746",
+    "training.py": "a3ba511cc45fc430014db713e72e357fa70525849de0b668f4e7e39aa20026b9"
+  },
+  "training_config_sha256": "ea854e83e1559de96d2d2da5f6c56d463ebe975296e233ae6e6f86239d6737f5"
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "model_id": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "max_context": 3072,
+  "inference_seed": 5482,
+  "temperature": 0,
+  "training_configs": {
+    "sft": "sft.json",
+    "rl": "rl.json"
+  },
+  "methods": {
+    "systematic": {
+      "runner": "rule"
+    },
+    "sft": {
+      "runner": "model",
+      "stage": "sft",
+      "artifact": "sft",
+      "config": "sft"
+    },
+    "rl-outcome": {
+      "runner": "model",
+      "stage": "outcome",
+      "artifact": "rl-outcome",
+      "config": "rl"
+    },
+    "rl-verify": {
+      "runner": "model",
+      "stage": "verify",
+      "artifact": "rl-verify",
+      "config": "rl"
+    },
+    "seed2-outcome": {
+      "runner": "model",
+      "stage": "outcome",
+      "artifact": "seed2-outcome",
+      "config": "rl"
+    },
+    "seed2-verify": {
+      "runner": "model",
+      "stage": "verify",
+      "artifact": "seed2-verify",
+      "config": "rl"
+    },
+    "matched-outcome": {
+      "runner": "model",
+      "stage": "outcome",
+      "artifact": "matched-outcome",
+      "config": "rl"
+    },
+    "matched-verify": {
+      "runner": "model",
+      "stage": "verify",
+      "artifact": "matched-verify",
+      "config": "rl"
+    }
+  },
+  "analysis": {
+    "primary_endpoint": "Paired absolute difference in end-to-end success (bonus minus outcome) on non-ambiguous held-out cases with contradictory or incomplete evidence. Also report all cases and separate contradiction/incomplete strata.",
+    "intervals": "Family-stratified paired percentile bootstrap, 2000 draws and seed 9081, conditional on the trained checkpoints and scenario families. The seed2 pair repeats RL from the same SFT with RL training seed 9139.",
+    "secondary": "Tool schema and environment argument validity, necessary evidence/window coverage, preference and common rules, clarification, verification, tokens, latency and measured optimizer updates.",
+    "personalization": "Comparison of fast and audit profile on the same fixtures, under held-out wording. In the approved group both repairs are valid. In the blocked group the common rule requires the same repair under both profiles, exercising held-out audit + blocked + incomplete.",
+    "robustness": "Change physical row scan volume, filter candidate width and active batch sessions on independent axes. Report clean reference, temporary failure, missing scope and increased verification depth. Measured rate includes local tools and decoding.",
+    "matched_updates": "If the realized update counts differ by at least five and the larger is at least 1.5 times the smaller, retain the lower-update arm and replay the higher-update arm from the same SFT and original RL seed, stopping at the lower count. Rollout counts may differ; report realized counts for both."
+  },
+  "panels": {
+    "primary": {
+      "split": "test",
+      "seed": 683,
+      "count_per_family": 12,
+      "max_turns": 12,
+      "sessions": 4,
+      "methods": [
+        "systematic",
+        "sft",
+        "rl-outcome",
+        "rl-verify"
+      ],
+      "optional_methods": [
+        "seed2-outcome",
+        "seed2-verify",
+        "matched-outcome",
+        "matched-verify"
+      ],
+      "paired_methods": {
+        "primary": [
+          "rl-outcome",
+          "rl-verify"
+        ],
+        "seed2": [
+          "seed2-outcome",
+          "seed2-verify"
+        ],
+        "matched_updates": [
+          "matched-outcome",
+          "matched-verify"
+        ]
+      },
+      "cells": {
+        "mixed": {
+          "depth": 3
+        }
+      }
+    },
+    "personalization": {
+      "split": "test",
+      "seed": 902,
+      "count_per_family": 6,
+      "max_turns": 12,
+      "sessions": 4,
+      "methods": [
+        "sft",
+        "rl-outcome",
+        "rl-verify"
+      ],
+      "profile_pairs": {
+        "eligible": [
+          "eligible-fast",
+          "eligible-audit"
+        ],
+        "control": [
+          "control-fast",
+          "control-audit"
+        ]
+      },
+      "cells": {
+        "eligible-fast": {
+          "profile": "fast",
+          "profile_style": "heldout",
+          "stress": "incomplete",
+          "approval": "allowed"
+        },
+        "eligible-audit": {
+          "profile": "audit",
+          "profile_style": "heldout",
+          "stress": "incomplete",
+          "approval": "allowed"
+        },
+        "control-fast": {
+          "profile": "fast",
+          "profile_style": "heldout",
+          "stress": "incomplete",
+          "approval": "blocked"
+        },
+        "control-audit": {
+          "profile": "audit",
+          "profile_style": "heldout",
+          "stress": "incomplete",
+          "approval": "blocked"
+        }
+      }
+    },
+    "robustness": {
+      "split": "test",
+      "seed": 2742,
+      "count_per_family": 4,
+      "max_turns": 12,
+      "sessions": 4,
+      "methods": [
+        "sft",
+        "rl-outcome",
+        "rl-verify"
+      ],
+      "cells": {
+        "reference": {
+          "stress": "clean"
+        },
+        "volume-4096": {
+          "stress": "clean",
+          "volume": 4096
+        },
+        "volume-65536": {
+          "stress": "clean",
+          "volume": 65536
+        },
+        "information-4": {
+          "stress": "clean",
+          "width": 4
+        },
+        "information-8": {
+          "stress": "clean",
+          "width": 8
+        },
+        "sessions-1": {
+          "stress": "clean",
+          "sessions": 1
+        },
+        "sessions-8": {
+          "stress": "clean",
+          "sessions": 8
+        },
+        "transient": {
+          "stress": "transient"
+        },
+        "missing": {
+          "stress": "missing"
+        },
+        "deep": {
+          "stress": "clean",
+          "depth": 3
+        }
+      }
+    }
+  }
+}
