@@ -4,12 +4,13 @@ import json
 import os
 from pathlib import Path
 
-from tracemedic.config import Settings
-from tracemedic.factory import build_engine as select_engine
-from tracemedic.mcp_client import connect_tools
+from tracemedic.access_anomaly.cli import add_arguments, execute_access
 
 
 def build_engine(args):
+    from tracemedic.config import Settings
+    from tracemedic.factory import build_engine as select_engine
+
     changes = {}
     if args.data_dir:
         changes["data_dir"] = Path(args.data_dir).resolve()
@@ -55,6 +56,8 @@ async def execute(args):
     if args.command == "list":
         print(json.dumps(engine.store.runs(), indent=2))
     if args.command == "tools":
+        from tracemedic.mcp_client import connect_tools
+
         run = engine.create(args.incident)
         version = 2 if engine.store.run(run)["state"].get("engine_version") == "v2" else 1
         async with connect_tools(
@@ -107,7 +110,13 @@ def main():
     tools.add_argument("incident", default="case-01", nargs="?")
     serve = commands.add_parser("serve")
     serve.add_argument("--port", type=int, default=8000)
+    access = commands.add_parser(
+        "access-anomaly", help="Run the offline synthetic access anomaly experiment"
+    )
+    add_arguments(access)
     args = parser.parse_args()
+    if args.command == "access-anomaly":
+        raise SystemExit(execute_access(args))
     if args.command == "serve":
         if args.data_dir:
             os.environ["TRACEMEDIC_DATA_DIR"] = str(Path(args.data_dir).resolve())

@@ -4,6 +4,8 @@ TraceMedic is a local research project on LLMs that investigate and repair simul
 
 **[Final release v0.3.0](https://github.com/Alecbossard/TraceMedic/releases/tag/v0.3.0)** · [Replay archive](https://github.com/Alecbossard/TraceMedic/releases/download/v0.3.0/tracemedic-v0.3.0-replay.zip) · [SHA-256](https://github.com/Alecbossard/TraceMedic/releases/download/v0.3.0/tracemedic-v0.3.0-replay.zip.sha256)
 
+The `tracemedic access-anomaly` command runs an offline defensive review benchmark on fictional organizations. It compares policy rules, tabular learning and graph neighborhood learning, and exports dated evidence for human review. See the [experiment report and reproduction commands](experiments/access-anomaly/README.md).
+
 ## Architecture
 
 A simulated ticket describes a dashboard discrepancy. Tools read synthetic tables, a catalog, change history, and, in later experiments, a signed ticket. They can apply an authorized repair to an episode's state and check the dashboard over multiple windows. The simulator scores the diagnosis, evidence and final state. A clarification is appropriate when the incident scope is genuinely missing.
