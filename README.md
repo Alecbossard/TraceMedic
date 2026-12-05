@@ -4,6 +4,8 @@
 
 TraceMedic takes a captured incident, investigates its files, tests hypotheses against a reproducible fixture, and returns either a source-linked finding or explicit uncertainty. The local workbench exposes delegation, tool calls, competing hypotheses, checks, and durable recovery. It proposes next actions; it does not patch the affected software.
 
+The `tracemedic access-anomaly` command runs an offline defensive review benchmark on fictional organizations. It compares policy rules, tabular learning and graph neighborhood learning, and exports dated evidence for human review. See the [experiment report and reproduction commands](experiments/access-anomaly/README.md).
+
 ![TraceMedic workbench with a real Qwen3 investigation](docs/evidence/desktop-investigation.png)
 
 ## Run the demo
