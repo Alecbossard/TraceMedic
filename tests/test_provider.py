@@ -49,6 +49,8 @@ async def test_actual_http_timeout_is_reported_without_fallback(settings):
 async def test_actual_http_malformed_decisions_never_become_success(settings, message):
     class MalformedModel(BaseHTTPRequestHandler):
         def do_POST(self):
+            # Drain the request so closing the socket does not reset the response on Windows.
+            self.rfile.read(int(self.headers["Content-Length"]))
             body = json.dumps({"message": message}).encode()
             self.send_response(200)
             self.send_header("Content-Length", str(len(body)))
