@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "review_rate": {
+    "rule": 0.06,
+    "behavior": 0.06
+  },
+  "budget_rounding": "floor(rate * eligible events), minimum 1 per nonempty organization queue",
+  "ranking_scope": "offline top-k per organization and family, from event-time scores",
+  "temporal_scope": "train before validation before test; earlier events only in history",
+  "tie_break": "SHA-256 of fixed namespace and opaque event ID",
+  "validation_selection": "smallest rate retaining 80% of best mean recall across four methods",
+  "validation_organizations": [
+    "0c1429dc3fcd3bc40d44a3c6",
+    "56540079a199a5a201cf3c7f",
+    "a6ead6454dd706bb99e4c9df",
+    "f74fd9459820d508f75d3765"
+  ],
+  "validation_sweep": {
+    "rule": [
+      {
+        "rate": 0.02,
+        "mean_recall": 0.1111111111111111,
+        "methods": {
+          "rules": {
+            "true_positives": 20,
+            "alerts": 20,
+            "positives": 63,
+            "precision": 1.0,
+            "recall": 0.31746031746031744
+          },
+          "tabular": {
+            "true_positives": 2,
+            "alerts": 20,
+            "positives": 63,
+            "precision": 0.1,
+            "recall": 0.031746031746031744
+          },
+          "graph": {
+            "true_positives": 3,
+            "alerts": 20,
+            "positives": 63,
+            "precision": 0.15,
+            "recall": 0.047619047619047616
+          },
+          "ablation": {
+            "true_positives": 3,
+            "alerts": 20,
+            "positives": 63,
+            "precision": 0.15,
+            "recall": 0.047619047619047616
+          }
+        }
+      },
+      {
+        "rate": 0.04,
+        "mean_recall": 0.23809523809523808,
+        "methods": {
+          "rules": {
+            "true_positives": 43,
+            "alerts": 43,
+            "positives": 63,
+            "precision": 1.0,
+            "recall": 0.6825396825396826
+          },
+          "tabular": {
+            "true_positives": 4,
+            "alerts": 43,
+            "positives": 63,
+            "precision": 0.09302325581395349,
+            "recall": 0.06349206349206349
+          },
+          "graph": {
+            "true_positives": 6,
+            "alerts": 43,
+            "positives": 63,
+            "precision": 0.13953488372093023,
+            "recall": 0.09523809523809523
+          },
+          "ablation": {
+            "true_positives": 7,
+            "alerts": 43,
+            "positives": 63,
+            "precision": 0.16279069767441862,
+            "recall": 0.1111111111111111
+          }
+        }
+      },
+      {
+        "rate": 0.06,
+        "mean_recall": 0.32539682539682535,
+        "methods": {
+          "rules": {
+            "true_positives": 58,
+            "alerts": 64,
+            "positives": 63,
+            "precision": 0.90625,
+            "recall": 0.9206349206349206
+          },
+          "tabular": {
+            "true_positives": 8,
+            "alerts": 64,
+            "positives": 63,
+            "precision": 0.125,
+            "recall": 0.12698412698412698
+          },
+          "graph": {
+            "true_positives": 8,
+            "alerts": 64,
+            "positives": 63,
+            "precision": 0.125,
+            "recall": 0.12698412698412698
+          },
+          "ablation": {
+            "true_positives": 8,
+            "alerts": 64,
+            "positives": 63,
+            "precision": 0.125,
+            "recall": 0.12698412698412698
+          }
+        }
+      },
+      {
+        "rate": 0.08,
+        "mean_recall": 0.3849206349206349,
+        "methods": {
+          "rules": {
+            "true_positives": 63,
+            "alerts": 88,
+            "positives": 63,
+            "precision": 0.7159090909090909,
+            "recall": 1.0
+          },
+          "tabular": {
+            "true_positives": 12,
+            "alerts": 88,
+            "positives": 63,
+            "precision": 0.13636363636363635,
+            "recall": 0.19047619047619047
+          },
+          "graph": {
+            "true_positives": 11,
+            "alerts": 88,
+            "positives": 63,
+            "precision": 0.125,
+            "recall": 0.1746031746031746
+          },
+          "ablation": {
+            "true_positives": 11,
+            "alerts": 88,
+            "positives": 63,
+            "precision": 0.125,
+            "recall": 0.1746031746031746
+          }
+        }
+      }
+    ],
+    "behavior": [
+      {
+        "rate": 0.02,
+        "mean_recall": 0.09297520661157024,
+        "methods": {
+          "rules": {
+            "true_positives": 10,
+            "alerts": 20,
+            "positives": 121,
+            "precision": 0.5,
+            "recall": 0.08264462809917356
+          },
+          "tabular": {
+            "true_positives": 19,
+            "alerts": 20,
+            "positives": 121,
+            "precision": 0.95,
+            "recall": 0.15702479338842976
+          },
+          "graph": {
+            "true_positives": 7,
+            "alerts": 20,
+            "positives": 121,
+            "precision": 0.35,
+            "recall": 0.05785123966942149
+          },
+          "ablation": {
+            "true_positives": 9,
+            "alerts": 20,
+            "positives": 121,
+            "precision": 0.45,
+            "recall": 0.0743801652892562
+          }
+        }
+      },
+      {
+        "rate": 0.04,
+        "mean_recall": 0.17355371900826447,
+        "methods": {
+          "rules": {
+            "true_positives": 18,
+            "alerts": 41,
+            "positives": 121,
+            "precision": 0.43902439024390244,
+            "recall": 0.1487603305785124
+          },
+          "tabular": {
+            "true_positives": 31,
+            "alerts": 41,
+            "positives": 121,
+            "precision": 0.7560975609756098,
+            "recall": 0.256198347107438
+          },
+          "graph": {
+            "true_positives": 14,
+            "alerts": 41,
+            "positives": 121,
+            "precision": 0.34146341463414637,
+            "recall": 0.11570247933884298
+          },
+          "ablation": {
+            "true_positives": 21,
+            "alerts": 41,
+            "positives": 121,
+            "precision": 0.5121951219512195,
+            "recall": 0.17355371900826447
+          }
+        }
+      },
+      {
+        "rate": 0.06,
+        "mean_recall": 0.2231404958677686,
+        "methods": {
+          "rules": {
+            "true_positives": 25,
+            "alerts": 62,
+            "positives": 121,
+            "precision": 0.4032258064516129,
+            "recall": 0.2066115702479339
+          },
+          "tabular": {
+            "true_positives": 35,
+            "alerts": 62,
+            "positives": 121,
+            "precision": 0.5645161290322581,
+            "recall": 0.2892561983471074
+          },
+          "graph": {
+            "true_positives": 21,
+            "alerts": 62,
+            "positives": 121,
+            "precision": 0.3387096774193548,
+            "recall": 0.17355371900826447
+          },
+          "ablation": {
+            "true_positives": 27,
+            "alerts": 62,
+            "positives": 121,
+            "precision": 0.43548387096774194,
+            "recall": 0.2231404958677686
+          }
+        }
+      },
+      {
+        "rate": 0.08,
+        "mean_recall": 0.2665289256198347,
+        "methods": {
+          "rules": {
+            "true_positives": 30,
+            "alerts": 83,
+            "positives": 121,
+            "precision": 0.3614457831325301,
+            "recall": 0.24793388429752067
+          },
+          "tabular": {
+            "true_positives": 40,
+            "alerts": 83,
+            "positives": 121,
+            "precision": 0.4819277108433735,
+            "recall": 0.3305785123966942
+          },
+          "graph": {
+            "true_positives": 28,
+            "alerts": 83,
+            "positives": 121,
+            "precision": 0.3373493975903614,
+            "recall": 0.23140495867768596
+          },
+          "ablation": {
+            "true_positives": 31,
+            "alerts": 83,
+            "positives": 121,
+            "precision": 0.37349397590361444,
+            "recall": 0.256198347107438
+          }
+        }
+      }
+    ]
+  },
+  "model_seed": 3407,
+  "cluster_seeds": [
+    13,
+    37,
+    83,
+    101,
+    193
+  ],
+  "bootstrap_seed": 7341,
+  "bootstrap_replicates": 2000,
+  "data_sha256": "82cab665c9b16aa4a5ba4d35f92cee1ab0d7f38d0bbb003d9cf9159b82e60d7b",
+  "model_sha256": "24fdf20c42dce39ddfdbd1b46188b3a2371df8af10fe616534d711556a00cd54",
+  "cluster_count": 4,
+  "cluster_count_source": "number of distinct simulator profiles in training organizations",
+  "train_cases": 2094,
+  "train_fitted_cases": 1982,
+  "validation_cases": 1167,
+  "runtime": {
+    "numpy": "2.4.1",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "python": "3.13.1"
+  }
+}

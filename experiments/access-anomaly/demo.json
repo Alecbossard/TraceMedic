@@ -1,0 +1,616 @@
+{
+  "data_sha256": "82cab665c9b16aa4a5ba4d35f92cee1ab0d7f38d0bbb003d9cf9159b82e60d7b",
+  "protocol_sha256": "a24f190707f96c927b68d62e7dd2cae547d6028c880acde0e48a9ac491dda18c",
+  "decisions": [
+    {
+      "example": "rule",
+      "example_selection": "review_queue",
+      "organization_id": "24d3211529b4fb9293999b83",
+      "event_id": "c7b21407aff8acc735be2b9c",
+      "event_time": "2026-03-21T16:08:01+00:00",
+      "disposition": "human_review",
+      "selected_by_family": {
+        "rule": [
+          "rules"
+        ]
+      },
+      "rule_check": {
+        "status": "violation",
+        "reason": "The latest dated role policy denies update on the target.",
+        "deterministic_ranking_score": 1.0,
+        "relations": [
+          {
+            "source": "c7b21407aff8acc735be2b9c",
+            "kind": "TARGETS",
+            "target": "1d974574739d1858a185c865",
+            "timestamp": 1774109281,
+            "operation": null,
+            "observed_at": "2026-03-21T16:08:01+00:00"
+          },
+          {
+            "source": "c7b21407aff8acc735be2b9c",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774109281,
+            "operation": null,
+            "observed_at": "2026-03-21T16:08:01+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "c7b21407aff8acc735be2b9c",
+            "timestamp": 1774109281,
+            "operation": null,
+            "observed_at": "2026-03-21T16:08:01+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "HAS_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1773273600,
+            "operation": null,
+            "observed_at": "2026-03-12T00:00:00+00:00"
+          },
+          {
+            "source": "3e8a25533ede596e0eda4a2b",
+            "kind": "DENIES",
+            "target": "1d974574739d1858a185c865",
+            "timestamp": 1773273600,
+            "operation": "update",
+            "observed_at": "2026-03-12T00:00:00+00:00"
+          }
+        ]
+      },
+      "behavior_context": {
+        "reason": "Among 19 earlier complete accesses by the same identity, 15 occurred within three clock hours, 3 targeted the same resource group, and 8 used the same operation. Cited relations show up to three recent examples.",
+        "heuristic_score": 0.5109999999999999,
+        "relations": [
+          {
+            "source": "c7b21407aff8acc735be2b9c",
+            "kind": "TARGETS",
+            "target": "1d974574739d1858a185c865",
+            "timestamp": 1774109281,
+            "operation": null,
+            "observed_at": "2026-03-21T16:08:01+00:00"
+          },
+          {
+            "source": "c7b21407aff8acc735be2b9c",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774109281,
+            "operation": null,
+            "observed_at": "2026-03-21T16:08:01+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "c7b21407aff8acc735be2b9c",
+            "timestamp": 1774109281,
+            "operation": null,
+            "observed_at": "2026-03-21T16:08:01+00:00"
+          },
+          {
+            "source": "9b605924f70809f1475e96f2",
+            "kind": "TARGETS",
+            "target": "8ab5620b6a8d51be0f73f9fb",
+            "timestamp": 1774026500,
+            "operation": null,
+            "observed_at": "2026-03-20T17:08:20+00:00"
+          },
+          {
+            "source": "9b605924f70809f1475e96f2",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774026500,
+            "operation": null,
+            "observed_at": "2026-03-20T17:08:20+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "9b605924f70809f1475e96f2",
+            "timestamp": 1774026500,
+            "operation": null,
+            "observed_at": "2026-03-20T17:08:20+00:00"
+          },
+          {
+            "source": "c8d84dd8dbc384d5fa0814d0",
+            "kind": "TARGETS",
+            "target": "3b4d67db485eae0d21f24695",
+            "timestamp": 1774029315,
+            "operation": null,
+            "observed_at": "2026-03-20T17:55:15+00:00"
+          },
+          {
+            "source": "c8d84dd8dbc384d5fa0814d0",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774029315,
+            "operation": null,
+            "observed_at": "2026-03-20T17:55:15+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "c8d84dd8dbc384d5fa0814d0",
+            "timestamp": 1774029315,
+            "operation": null,
+            "observed_at": "2026-03-20T17:55:15+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "e0dfab6a7b00cf0b055bac3d",
+            "timestamp": 1774039926,
+            "operation": null,
+            "observed_at": "2026-03-20T20:52:06+00:00"
+          },
+          {
+            "source": "e0dfab6a7b00cf0b055bac3d",
+            "kind": "TARGETS",
+            "target": "d5a93ba676d2bfc55674943a",
+            "timestamp": 1774039926,
+            "operation": null,
+            "observed_at": "2026-03-20T20:52:06+00:00"
+          },
+          {
+            "source": "e0dfab6a7b00cf0b055bac3d",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774039926,
+            "operation": null,
+            "observed_at": "2026-03-20T20:52:06+00:00"
+          }
+        ]
+      },
+      "statistical_ranking_scores": {
+        "tabular": {
+          "rule": 0.29268173830757793,
+          "behavior": 0.06831636871260642
+        },
+        "graph": {
+          "rule": 0.723558194772349,
+          "behavior": 0.017313191718945707
+        },
+        "ablation": {
+          "rule": 0.4657831621312398,
+          "behavior": 0.07906976199409624
+        }
+      },
+      "graph_context_check": {
+        "scores_with_neighborhood_masked": {
+          "rule": 0.8621844289956191,
+          "behavior": 0.008606005876095172
+        },
+        "message_counts": {
+          "actor_history": 8,
+          "role_peer_history": 12,
+          "resource_history": 11
+        },
+        "sampled_neighborhood_relations": [
+          {
+            "source": "c7b21407aff8acc735be2b9c",
+            "kind": "TARGETS",
+            "target": "1d974574739d1858a185c865",
+            "timestamp": 1774109281,
+            "operation": null,
+            "observed_at": "2026-03-21T16:08:01+00:00"
+          },
+          {
+            "source": "c7b21407aff8acc735be2b9c",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774109281,
+            "operation": null,
+            "observed_at": "2026-03-21T16:08:01+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "c7b21407aff8acc735be2b9c",
+            "timestamp": 1774109281,
+            "operation": null,
+            "observed_at": "2026-03-21T16:08:01+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "e0dfab6a7b00cf0b055bac3d",
+            "timestamp": 1774039926,
+            "operation": null,
+            "observed_at": "2026-03-20T20:52:06+00:00"
+          },
+          {
+            "source": "e0dfab6a7b00cf0b055bac3d",
+            "kind": "TARGETS",
+            "target": "d5a93ba676d2bfc55674943a",
+            "timestamp": 1774039926,
+            "operation": null,
+            "observed_at": "2026-03-20T20:52:06+00:00"
+          },
+          {
+            "source": "e0dfab6a7b00cf0b055bac3d",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774039926,
+            "operation": null,
+            "observed_at": "2026-03-20T20:52:06+00:00"
+          },
+          {
+            "source": "3591dac7a8752fa352c41627",
+            "kind": "ACTOR_OF",
+            "target": "b8820075fbcced2eaab6bfe7",
+            "timestamp": 1774109085,
+            "operation": null,
+            "observed_at": "2026-03-21T16:04:45+00:00"
+          },
+          {
+            "source": "b8820075fbcced2eaab6bfe7",
+            "kind": "TARGETS",
+            "target": "2b30807ca87f6f327eb351e5",
+            "timestamp": 1774109085,
+            "operation": null,
+            "observed_at": "2026-03-21T16:04:45+00:00"
+          },
+          {
+            "source": "b8820075fbcced2eaab6bfe7",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774109085,
+            "operation": null,
+            "observed_at": "2026-03-21T16:04:45+00:00"
+          },
+          {
+            "source": "3e1db6f83cce03d7fbc78ac2",
+            "kind": "ACTOR_OF",
+            "target": "f53a1da7bf3fcb419e73cab6",
+            "timestamp": 1774086334,
+            "operation": null,
+            "observed_at": "2026-03-21T09:45:34+00:00"
+          },
+          {
+            "source": "f53a1da7bf3fcb419e73cab6",
+            "kind": "TARGETS",
+            "target": "1d974574739d1858a185c865",
+            "timestamp": 1774086334,
+            "operation": null,
+            "observed_at": "2026-03-21T09:45:34+00:00"
+          },
+          {
+            "source": "f53a1da7bf3fcb419e73cab6",
+            "kind": "USES_ROLE",
+            "target": "875ffe4067f27a113f9141d1",
+            "timestamp": 1774086334,
+            "operation": null,
+            "observed_at": "2026-03-21T09:45:34+00:00"
+          }
+        ]
+      },
+      "recommendation": "Review the recorded access and the policy that was active at the event time."
+    },
+    {
+      "example": "behavior",
+      "example_selection": "review_queue",
+      "organization_id": "24d3211529b4fb9293999b83",
+      "event_id": "614331925e03ea6b2976f79a",
+      "event_time": "2026-03-29T02:06:54+00:00",
+      "disposition": "human_review",
+      "selected_by_family": {
+        "behavior": [
+          "rules",
+          "tabular",
+          "graph",
+          "ablation"
+        ]
+      },
+      "rule_check": {
+        "status": "allowed",
+        "reason": "The latest dated role policy allows read on the target.",
+        "deterministic_ranking_score": 0.0,
+        "relations": [
+          {
+            "source": "614331925e03ea6b2976f79a",
+            "kind": "TARGETS",
+            "target": "bf19d7e7b34e94f399136b10",
+            "timestamp": 1774750014,
+            "operation": null,
+            "observed_at": "2026-03-29T02:06:54+00:00"
+          },
+          {
+            "source": "614331925e03ea6b2976f79a",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774750014,
+            "operation": null,
+            "observed_at": "2026-03-29T02:06:54+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "614331925e03ea6b2976f79a",
+            "timestamp": 1774750014,
+            "operation": null,
+            "observed_at": "2026-03-29T02:06:54+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "HAS_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1773273600,
+            "operation": null,
+            "observed_at": "2026-03-12T00:00:00+00:00"
+          },
+          {
+            "source": "3e8a25533ede596e0eda4a2b",
+            "kind": "ALLOWS",
+            "target": "bf19d7e7b34e94f399136b10",
+            "timestamp": 1773273600,
+            "operation": "read",
+            "observed_at": "2026-03-12T00:00:00+00:00"
+          }
+        ]
+      },
+      "behavior_context": {
+        "reason": "Among 33 earlier complete accesses by the same identity, 0 occurred within three clock hours, 6 targeted the same resource group, and 12 used the same operation. Cited relations show up to three recent examples.",
+        "heuristic_score": 0.8511764705882353,
+        "relations": [
+          {
+            "source": "614331925e03ea6b2976f79a",
+            "kind": "TARGETS",
+            "target": "bf19d7e7b34e94f399136b10",
+            "timestamp": 1774750014,
+            "operation": null,
+            "observed_at": "2026-03-29T02:06:54+00:00"
+          },
+          {
+            "source": "614331925e03ea6b2976f79a",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774750014,
+            "operation": null,
+            "observed_at": "2026-03-29T02:06:54+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "614331925e03ea6b2976f79a",
+            "timestamp": 1774750014,
+            "operation": null,
+            "observed_at": "2026-03-29T02:06:54+00:00"
+          },
+          {
+            "source": "2953d2811a347cdcb59c1c58",
+            "kind": "TARGETS",
+            "target": "3b4d67db485eae0d21f24695",
+            "timestamp": 1774639820,
+            "operation": null,
+            "observed_at": "2026-03-27T19:30:20+00:00"
+          },
+          {
+            "source": "2953d2811a347cdcb59c1c58",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774639820,
+            "operation": null,
+            "observed_at": "2026-03-27T19:30:20+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "2953d2811a347cdcb59c1c58",
+            "timestamp": 1774639820,
+            "operation": null,
+            "observed_at": "2026-03-27T19:30:20+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "f1af18a4957769783cc9f07f",
+            "timestamp": 1774706675,
+            "operation": null,
+            "observed_at": "2026-03-28T14:04:35+00:00"
+          },
+          {
+            "source": "f1af18a4957769783cc9f07f",
+            "kind": "TARGETS",
+            "target": "8ab5620b6a8d51be0f73f9fb",
+            "timestamp": 1774706675,
+            "operation": null,
+            "observed_at": "2026-03-28T14:04:35+00:00"
+          },
+          {
+            "source": "f1af18a4957769783cc9f07f",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774706675,
+            "operation": null,
+            "observed_at": "2026-03-28T14:04:35+00:00"
+          },
+          {
+            "source": "5e4258c1b74781f367a187f0",
+            "kind": "TARGETS",
+            "target": "348ebc5a6679063c3b1ef2bd",
+            "timestamp": 1774727438,
+            "operation": null,
+            "observed_at": "2026-03-28T19:50:38+00:00"
+          },
+          {
+            "source": "5e4258c1b74781f367a187f0",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774727438,
+            "operation": null,
+            "observed_at": "2026-03-28T19:50:38+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "5e4258c1b74781f367a187f0",
+            "timestamp": 1774727438,
+            "operation": null,
+            "observed_at": "2026-03-28T19:50:38+00:00"
+          }
+        ]
+      },
+      "statistical_ranking_scores": {
+        "tabular": {
+          "rule": 0.0020361859748644264,
+          "behavior": 0.9694939269220978
+        },
+        "graph": {
+          "rule": 0.001694972619410229,
+          "behavior": 0.973724861679026
+        },
+        "ablation": {
+          "rule": 0.002987370498336536,
+          "behavior": 0.9631217386208433
+        }
+      },
+      "graph_context_check": {
+        "scores_with_neighborhood_masked": {
+          "rule": 0.0063393252663951636,
+          "behavior": 0.952773225640206
+        },
+        "message_counts": {
+          "actor_history": 6,
+          "role_peer_history": 12,
+          "resource_history": 11
+        },
+        "sampled_neighborhood_relations": [
+          {
+            "source": "614331925e03ea6b2976f79a",
+            "kind": "TARGETS",
+            "target": "bf19d7e7b34e94f399136b10",
+            "timestamp": 1774750014,
+            "operation": null,
+            "observed_at": "2026-03-29T02:06:54+00:00"
+          },
+          {
+            "source": "614331925e03ea6b2976f79a",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774750014,
+            "operation": null,
+            "observed_at": "2026-03-29T02:06:54+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "614331925e03ea6b2976f79a",
+            "timestamp": 1774750014,
+            "operation": null,
+            "observed_at": "2026-03-29T02:06:54+00:00"
+          },
+          {
+            "source": "5e4258c1b74781f367a187f0",
+            "kind": "TARGETS",
+            "target": "348ebc5a6679063c3b1ef2bd",
+            "timestamp": 1774727438,
+            "operation": null,
+            "observed_at": "2026-03-28T19:50:38+00:00"
+          },
+          {
+            "source": "5e4258c1b74781f367a187f0",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774727438,
+            "operation": null,
+            "observed_at": "2026-03-28T19:50:38+00:00"
+          },
+          {
+            "source": "d125e2adeea4e6959078fb5b",
+            "kind": "ACTOR_OF",
+            "target": "5e4258c1b74781f367a187f0",
+            "timestamp": 1774727438,
+            "operation": null,
+            "observed_at": "2026-03-28T19:50:38+00:00"
+          },
+          {
+            "source": "3591dac7a8752fa352c41627",
+            "kind": "ACTOR_OF",
+            "target": "fd62dc4ec06f503b2e002d20",
+            "timestamp": 1774719620,
+            "operation": null,
+            "observed_at": "2026-03-28T17:40:20+00:00"
+          },
+          {
+            "source": "fd62dc4ec06f503b2e002d20",
+            "kind": "TARGETS",
+            "target": "bf19d7e7b34e94f399136b10",
+            "timestamp": 1774719620,
+            "operation": null,
+            "observed_at": "2026-03-28T17:40:20+00:00"
+          },
+          {
+            "source": "fd62dc4ec06f503b2e002d20",
+            "kind": "USES_ROLE",
+            "target": "3e8a25533ede596e0eda4a2b",
+            "timestamp": 1774719620,
+            "operation": null,
+            "observed_at": "2026-03-28T17:40:20+00:00"
+          },
+          {
+            "source": "034516a0fc98f4cfeecad727",
+            "kind": "ACTOR_OF",
+            "target": "347ffd70b59a84c91d49da9b",
+            "timestamp": 1774721001,
+            "operation": null,
+            "observed_at": "2026-03-28T18:03:21+00:00"
+          },
+          {
+            "source": "347ffd70b59a84c91d49da9b",
+            "kind": "TARGETS",
+            "target": "bf19d7e7b34e94f399136b10",
+            "timestamp": 1774721001,
+            "operation": null,
+            "observed_at": "2026-03-28T18:03:21+00:00"
+          },
+          {
+            "source": "347ffd70b59a84c91d49da9b",
+            "kind": "USES_ROLE",
+            "target": "1161bfa207cfe72eb820a4d4",
+            "timestamp": 1774721001,
+            "operation": null,
+            "observed_at": "2026-03-28T18:03:21+00:00"
+          }
+        ]
+      },
+      "recommendation": "Review the authorized access with the identity owner and confirm the work context."
+    },
+    {
+      "example": "abstention",
+      "organization_id": "d6e1224df5256d7939f5ce36",
+      "event_id": "db318c6518e6a7a268f426d6",
+      "event_time": "2026-03-22T06:04:36+00:00",
+      "disposition": "abstain",
+      "selected_by_family": {},
+      "rule_check": {
+        "status": "abstain",
+        "reason": "Missing or conflicting observation for role used.",
+        "deterministic_ranking_score": null,
+        "relations": [
+          {
+            "source": "a6f2ee94634f6b387f3b6fb2",
+            "kind": "ACTOR_OF",
+            "target": "db318c6518e6a7a268f426d6",
+            "timestamp": 1774159476,
+            "operation": null,
+            "observed_at": "2026-03-22T06:04:36+00:00"
+          },
+          {
+            "source": "db318c6518e6a7a268f426d6",
+            "kind": "TARGETS",
+            "target": "2f73c013be15f05cfa15b696",
+            "timestamp": 1774159476,
+            "operation": null,
+            "observed_at": "2026-03-22T06:04:36+00:00"
+          }
+        ]
+      },
+      "behavior_context": null,
+      "statistical_ranking_scores": {},
+      "graph_context_check": null,
+      "recommendation": "Request the missing access facts before assigning a finding."
+    }
+  ]
+}
